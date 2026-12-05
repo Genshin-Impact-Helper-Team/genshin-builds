@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Submit feedback or report a bug
+    url: https://genshin-impact-helper-team.github.io/genshin-builds/en/
+    about: Please use our website's feedback form to submit a request or report a bug, we have automation set up to organize the feedback and make sure we can easily reply and work on it. Issues created directly here may be missed because they bypass our automation.
