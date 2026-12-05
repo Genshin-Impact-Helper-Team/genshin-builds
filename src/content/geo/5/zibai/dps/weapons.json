@@ -7,15 +7,7 @@
         },
         {
             "items": [
-                {
-                    "name": "uraku-misugiri",
-                    "note": {
-                        "en": "Assumes passive effect is doubled.",
-                        "fr": "Suppose que l'effet du passif est doublé.",
-                        "it": "La classifica pressuppone che la passiva sia raddoppiata.",
-                        "ru": "Предполагается удвоение эффекта Пассивной способности."
-                    }
-                }
+                "uraku-misugiri"
             ]
         },
         {
@@ -42,12 +34,9 @@
                         "it": "La classifica presuppone che i PS di Zibai siano mantenuti sopra il 90% per il 90% del tempo. Senza cure o scudi affidabili, quest'arma ha prestazioni peggiori di **[[weapon:flute-of-ezpitzal]] [R5]**.",
                         "ru": "Предполагается, что Пассивная способность работает 90% времени. Без достаточного лечения или щитов для поддержания уровня HP данное оружие уступает **[[weapon:flute-of-ezpitzal|Флейте Эспицаль]] [R5]**."
                     }
-                }
-            ]
-        },
-        {
-            "items": [
-                "peak-patrol-song"
+                },
+                "peak-patrol-song",
+                "beyond-the-chrysalis"
             ]
         },
         {
@@ -60,7 +49,11 @@
                         "it": "La classifica presuppone che **non** ci siano fluttuazioni di [[stat:hp]].",
                         "ru": "Предполагается, что уровень [[stat:hp|HP]] не меняется."
                     }
-                },
+                }
+            ]
+        },
+        {
+            "items": [
                 {
                     "name": "haran-geppaku-futsu",
                     "note": {
@@ -70,7 +63,6 @@
                         "ru": "Предполагается максимальный уровень Пассивной способности."
                     }
                 },
-                "athame-artis",
                 {
                     "name": "flute-of-ezpitzal",
                     "refinement": 5
