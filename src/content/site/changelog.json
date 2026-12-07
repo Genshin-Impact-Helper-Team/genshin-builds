@@ -5,6 +5,11 @@
             "version": "7.2",
             "entries": [
                 {
+                    "date": "December 7, 2026",
+                    "changes": "Added F2P Options to Alyosha's weapon rankings",
+                    "appliedBy": "Plo"
+                },
+                {
                     "date": "December 5, 2026",
                     "changes": "Updated Zibai for 7.2",
                     "appliedBy": "Speify, Plo"

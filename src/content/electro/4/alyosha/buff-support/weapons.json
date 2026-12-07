@@ -50,10 +50,10 @@
         },
         {
             "items": [
-                {
-                    "name": "song-of-the-vigil",
-                    "refinement": 5
-                }
+                "rightful-reward",
+                "song-of-the-vigil",
+                "kitain-cross-spear",
+                "the-catch"
             ]
         }
     ]
