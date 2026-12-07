@@ -50,8 +50,13 @@
         },
         {
             "items": [
+                {
+                    "name": "song-of-the-vigil",
+                    "note": {
+                        "en": "At R5 this weapon becomes the best craftable option for healing and personal damage assuming you can meet Energy Recharge requirements with it."
+                    }
+                },
                 "rightful-reward",
-                "song-of-the-vigil",
                 "kitain-cross-spear",
                 "the-catch"
             ]
