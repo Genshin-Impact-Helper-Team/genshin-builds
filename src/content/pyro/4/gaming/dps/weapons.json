@@ -19,7 +19,8 @@
                 {
                     "name": "serpent-spine",
                     "note": {
-                        "en": "Ranking assumes 3 stacks of the passive. At **[R5]**, this weapon performs roughly equal to **[[weapon:verdict]]**."
+                        "en": "Ranking assumes 3 stacks of the passive. [[note:r5-similar]] **[[weapon:verdict]]**.",
+                        "fr": "Le classement suppose 3 cumuls du passif. [[note:r5-similar]] **[[weapon:verdict]]**."
                     }
                 }
             ]
@@ -33,7 +34,7 @@
                 {
                     "name": "forged-by-the-golden-melody",
                     "note": {
-                        "en": "At **[R5]**, this weapon performs better than **[[weapon:beacon-of-the-reed-sea]]**"
+                        "en": "[[note:r5-better]] **[[weapon:beacon-of-the-reed-sea]]**"
                     }
                 }
             ]
