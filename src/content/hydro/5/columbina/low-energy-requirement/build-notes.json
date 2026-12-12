@@ -8,7 +8,31 @@
     },
     "notes": [
         {
+            "en": "[[character:columbina]] is a potent **Support to [[element:lunar]]s** who is also capable of **dealing substantial damage herself**. When [[character:columbina]] is in the team, all [[element:lunar]]s will be enabled.\n[[character:columbina]]'s [[ability:skill]] will follow the active character while **continuously applying [[element:hydro]] and dealing damage**, mimicking whatever [[element:lunar]] damage is dominant in your team. When cast, her [[ability:burst]] will create a Lunar Domain which **enhances [[element:lunar]] mechanics and provides strong buffs to [[element:lunar]] damage inflicted by all party members**. As such, [[character:columbina]] shines most when played alongside other Lunar characters, or in certain [[element:geo]] teams where she can enable [[element:lunar-crystallize]].",
+            "fr": "[[character:columbina]] est un puissant **Support pour les [[element:lunar]]** qui peut aussi **infliger des dégâts considérables par elle-même**. Lorsque [[character:columbina]] est dans l'équipe, toutes les [[element:lunar]] peuvent être déclenchées.\n Le [[ability:skill]] de [[character:columbina]] suit le personnage actif tout en **appliqueant [[element:hydro]] en continu et en infligeant des dégâts élémentaires** selon le type de réaction sélène principal de l'équipe. Son [[ability:burst]] créé un Domaine Lunaire qui **améliore les mécaniques des [[element:lunar]] et offre d'importants buffs aux dégâts des [[element:lunar]] de tous les membres de l'équipe**. Ainsi, [[character:columbina]] brille le plus lorsqu'elle est jouée avec d'autre personnages ayant un Disque Lunaire, ou dans certaines équipes [[element:geo]] où elle peut activer [[element:lunar-crystallize]]."
+        },
+        {
+            "en": "[[character:columbina]] uses her [[ability:burst]] every rotation in [[element:lunar-bloom]] teams, but **can opt to skip it or use it every other rotation** in other teams if she is using a weapon ranked equal to or better than **[[weapon:sacrificial-jade]]**, trading some buff uptime for higher personal damage.",
+            "fr": "[[character:columbina]] utilise son [[ability:burst]] à chaque rotation dans les équipes [[element:lunar-bloom]], mais **peut ne pas l'utiliser, ou seulement une fois sur deux** dans d'autres équipes si elle utilise une arme classée au même niveau ou plus haut que **[[weapon:sacrificial-jade]]**, échangeant un peu d'uptime de ses buffs contre des dégâts personnels plus élevés."
+        },
+        {
             "en": "## [[note:wip-weapon]]\n- [[weapon:clash-of-kings]]\n- [[weapon:starsealed-edict]]\n"
+        }
+    ],
+    "tips": [
+        {
+            "title": {
+                "en": "Starting at [C1]",
+                "fr": "À partir de la [C1]",
+                "it": "A partire dalla [C1]",
+                "ru": "Начиная с [C1]"
+            },
+            "content": {
+                "en": "Starting at **[C1]**, [[character:columbina]] should use her [[ability:burst]] before her [[ability:skill]] so the extra damage provided by the [C1] can be buffed by her [[ability:burst]].",
+                "fr": "A partir de la **[C1]**, [[character:columbina]] doit utiliser son [[ability:burst]] avant son [[ability:skill]] pour que les dégâts supplémentaires de la [C1] soient buff par son [[ability:burst]].",
+                "it": "A partire dalla **[C1]**, [[character:columbina]] dovrebbe utilizzare il [[ability:burst]] prima dell'[[ability:skill]] affinché l'Interferenza gravitazionale addizionale attivata dalla C1 venga potenziata dal suo [[ability:burst]].",
+                "ru": "Начиная с **[C1]**, [[character:columbina]] должна использовать [[ability:burst]] до [[ability:skill|Элементального навыка]], чтобы дополнительное Вмешательство тяготения получило бонус Лунного урона от [[ability:burst|Взрыва стихии]]."
+            }
         }
     ]
 }
