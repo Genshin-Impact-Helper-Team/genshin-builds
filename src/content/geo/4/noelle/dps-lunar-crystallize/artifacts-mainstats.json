@@ -1,7 +1,8 @@
 {
     "main_stats": {
         "sands": [
-            "def%",{
+            "def%",
+            {
                 "name": "atk%",
                 "note": {
                     "en": "[[stat:atk%]] sands can be better when below **[C6]**, gaining value at lower [[ability:burst]] Talent Level and higher weapon base ATK. For Talent level 9 and below, [[stat:atk%]] is better for most options.",
@@ -23,6 +24,7 @@
                 "name": "def%",
                 "note": {
                     "en": "It can perform similarly to or better than [[stat:geo-dmg]] in teams with high amounts of DMG% buffs.",
+                    "fr": "Peut avoir des performances similaires voire meilleures que [[stat:geo-dmg]] dans les équipes avec d'importants buffs de DGT%.",
                     "it": "Può avere prestazioni simili o migliori rispetto a [[stat:geo-dmg]] in team con elevati potenziamenti a DAN%.",
                     "ru": "В отрядах с большим количеством Бонусов урона может соответствовать [[stat:geo-dmg|Бонусу Гео урона]] или превосходить его."
                 }
