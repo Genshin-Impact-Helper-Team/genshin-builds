@@ -8,19 +8,31 @@
     },
     "notes": [
         {
-            "en": "[[character:columbina]] blesses her team with a large buff to Lunar reactions, while also inflicting good amounts of Lunar damage herself, mimicking whatever lunar reaction is dominant in your team.",
-            "fr": "[[character:columbina]] offre à son équipe un large buff pour les réactions sélènes, tout en infligeant elle même de bons dégâts sélène, imitant la réaction sélène majoritaire dans l'équipe.",
-            "it": "[[character:columbina]] dona al team un forte potenziamento alle reazioni Lunari, infliggendo al contempo una buona quantità di danni personali, replicando qualunque reazione Lunare sia prevalente nel tuo team.",
-            "ru": "[[character:columbina]] даёт отряду бонус урона к Лунным реакциям, а также самостоятельно наносит урон. Тип Лунного урона, наносимого её Элементальным навыком, зависит от того, какую Лунную реакцию чаще всего вызывает отряд."
+            "en": "[[character:columbina]] is a potent **Support to [[element:lunar]]s** who is also capable of **dealing substantial damage herself**. When [[character:columbina]] is in the team, all [[element:lunar]]s will be enabled.\n[[character:columbina]]'s [[ability:skill]] will follow the active character while **continuously applying [[element:hydro]] and dealing damage**, mimicking whatever [[element:lunar]] damage is dominant in your team. When cast, her [[ability:burst]] will create a Lunar Domain which **enhances [[element:lunar]] mechanics and provides strong buffs to [[element:lunar]] damage inflicted by all party members**. As such, [[character:columbina]] shines most when played alongside other Lunar characters, or in certain [[element:geo]] teams where she can enable [[element:lunar-crystallize]].",
+            "fr": "[[character:columbina]] est un puissant **Support pour les [[element:lunar]]** qui peut aussi **infliger des dégâts considérables par elle-même**. Lorsque [[character:columbina]] est dans l'équipe, toutes les [[element:lunar]] peuvent être déclenchées.\n Le [[ability:skill]] de [[character:columbina]] suit le personnage actif tout en **appliqueant [[element:hydro]] en continu et en infligeant des dégâts élémentaires** selon le type de réaction sélène principal de l'équipe. Son [[ability:burst]] créé un Domaine Lunaire qui **améliore les mécaniques des [[element:lunar]] et offre d'importants buffs aux dégâts des [[element:lunar]] de tous les membres de l'équipe**. Ainsi, [[character:columbina]] brille le plus lorsqu'elle est jouée avec d'autre personnages ayant un Disque Lunaire, ou dans certaines équipes [[element:geo]] où elle peut activer [[element:lunar-crystallize]]."
         },
         {
-            "en": "Starting at **[C1]**, [[character:columbina]] should use her [[ability:burst]] before her [[ability:skill]] so the extra Gravity Interference triggered by C1 will be buffed by her [[ability:burst]].",
-            "fr": "A partir de la **[C1]**, [[character:columbina]] doit utiliser son [[ability:burst]] avant son [[ability:skill]] pour que l'interférence gravitationnelle déclenchée par la C1 soit buff par son [[ability:burst]].",
-            "it": "A partire dalla **[C1]**, [[character:columbina]] dovrebbe utilizzare il [[ability:burst]] prima dell'[[ability:skill]] affinché l'Interferenza gravitazionale addizionale attivata dalla C1 venga potenziata dal suo [[ability:burst]].",
-            "ru": "Начиная с **[C1]**, [[character:columbina]] должна использовать [[ability:burst]] до [[ability:skill|Элементального навыка]], чтобы дополнительное Вмешательство тяготения получило бонус Лунного урона от [[ability:burst|Взрыва стихии]]."
+            "en": "This section is dedicated to a [[character:columbina]] having high [[stat:er]] Requirements. This mostly happens in **[[character:nefer]]/[[element:lunar-bloom]]** teams, or teams with a **high-investment Lunar DPS unit**.",
+            "fr": "Cette section est dédiée au build de [[character:columbina]] lorsqu'elle a des besoins en [[stat:er]] élevés. Cela arrive principalement dans **les équipes [[character:nefer]]/[[element:lunar-bloom]]**, ou dans les équipes avec **un DPS Sélène très investi**."
         },
         {
             "en": "## [[note:wip-weapon]]\n- [[weapon:clash-of-kings]]\n- [[weapon:starsealed-edict]]\n"
+        }
+    ],
+    "tips": [
+        {
+            "title": {
+                "en": "Starting at [C1]",
+                "fr": "À partir de la [C1]",
+                "it": "A partire dalla [C1]",
+                "ru": "Начиная с [C1]"
+            },
+            "content": {
+                "en": "Starting at **[C1]**, [[character:columbina]] should use her [[ability:burst]] before her [[ability:skill]] so the extra damage provided by the [C1] can be buffed by her [[ability:burst]].",
+                "fr": "A partir de la **[C1]**, [[character:columbina]] doit utiliser son [[ability:burst]] avant son [[ability:skill]] pour que les dégâts supplémentaires de la [C1] soient buff par son [[ability:burst]].",
+                "it": "A partire dalla **[C1]**, [[character:columbina]] dovrebbe utilizzare il [[ability:burst]] prima dell'[[ability:skill]] affinché l'Interferenza gravitazionale addizionale attivata dalla C1 venga potenziata dal suo [[ability:burst]].",
+                "ru": "Начиная с **[C1]**, [[character:columbina]] должна использовать [[ability:burst]] до [[ability:skill|Элементального навыка]], чтобы дополнительное Вмешательство тяготения получило бонус Лунного урона от [[ability:burst|Взрыва стихии]]."
+            }
         }
     ]
 }

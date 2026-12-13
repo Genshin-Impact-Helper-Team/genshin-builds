@@ -5,13 +5,18 @@
             "version": "7.2",
             "entries": [
                 {
+                    "date": "December 13, 2026",
+                    "changes": "Added better notes to Aino, Support Columbina and Nilou's sections, thank you Rei for your contribution!",
+                    "appliedBy": "Plo, Rei"
+                },
+                {
                     "date": "December 10, 2026",
                     "changes": "Updated Gaming's weapons",
                     "appliedBy": "Quincy"
                 },
                 {
                     "date": "December 7, 2026",
-                    "changes": "Added F2P Options to Alyosha's weapon rankings",
+                    "changes": "Added F2P Options to Alyosha's weapon rankings.",
                     "appliedBy": "Plo"
                 },
                 {
