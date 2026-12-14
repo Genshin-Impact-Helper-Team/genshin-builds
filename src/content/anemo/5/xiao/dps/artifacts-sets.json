@@ -2,6 +2,21 @@
     "artifact_sets": [
         {
             "groups": [
+             {
+                    "items": [
+                        {
+                            "name": "long-nights-oath",
+                            "pieces": 4,
+                            "note": {
+                                "en": "With slow Plunge execution, this set has poorer uptime and might not be a big increase over **[[set:vermillion-hereafter]]** and **[[set:marechaussee-hunter]]**.",
+                            }
+                        }
+                    ]
+                 }
+            ]
+         },
+        {
+            "groups": [
                 {
                     "items": [
                         {
@@ -24,20 +39,6 @@
                         }
                     ]
                 },
-                {
-                    "items": [
-                        {
-                            "name": "long-nights-oath",
-                            "pieces": 4,
-                            "note": {
-                                "en": "While being a strong alternative to similar ranking sets, it is not recommended to farm this set currently as it combines an inefficient domain with a team- and skill- dependent damage performance.",
-                                "fr": "Bien qu'il soit une solide alternative aux sets au classement similaire, il n'est actuellement pas recommandé de farm ce set car il combine un domaine inefficace avec des performances de dégâts dépendantes de l'équipe et des compétences.",
-                                "it": "Pur essendo una valida alternativa a set simili in classifica, al momento non è consigliabile farmare questo set poiché combina un dominio inefficiente con prestazioni di danno dipendenti dal team utilizzato e dall'abilità del giocatore.",
-                                "ru": "Несмотря на отличный бонус набора, на данный момент не рекомендуется к фарму из-за неэффективного в целом данжа."
-                            }
-                        }
-                    ]
-                }
             ]
         },
         {
