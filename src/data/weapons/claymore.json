@@ -1808,5 +1808,100 @@
             240,
             56
         ]
+    },
+    "blazing-lionfang": {
+        "rarity": 4,
+        "version_released": "7.3",
+        "source": "Event",
+        "passive": {
+            "en": "After the equipping character has been off-field for at least 5s, they gain the Revitalizing Spark effect: ATK is increased by {{value}}%. Switching them on-field while in combat will deal AoE DMG to nearby opponents equal to {{value}}% of the equipping character's ATK, and this can be triggered once every 14s. The Revitalizing Spark effect will be canceled after the character has been on-field for more than 10s.",
+            "fr": "Lorsque le personnage équipé de l'arme fait partie de l'équipe mais n'est pas déployé pendant au moins 5 s, il obtient une étincelle revitalisante : augmente l'ATQ de {{value}}%. Le déployer pendant un combat permet d'infliger des DGT de zone d'une valeur équivalant à {{value}}% de son ATQ aux ennemis proches, cet effet pouvant être déclenché une fois toutes les 14 s. L'étincelle revitalisante disparaît si le personnage est déployé pendant plus de 10 s.",
+            "de": "Verleiht dem Träger, wenn er zumindest 5 s inaktiv in der Truppe ist, den Effekt „Zu neuem Leben erweckender Sternenfunke“: Erhöht den ANG um {{value}}%. Fügt, wenn der Träger im Kampf eingewechselt wird, Gegnern in der Nähe Flächenschaden zu, der {{value}}% des ANG des Trägers entspricht, 14 s Abklingzeit. Entfernt, sobald der Träger mehr als 10 s aktiv auf dem Feld ist, den Effekt „Zu neuem Leben erweckender Sternenfunke“.",
+            "it": "Dopo che il personaggio equipaggiato con quest'arma è rimasto fuori campo per almeno 5 s, ottiene l'effetto Scintilla rivitalizzante, che aumenta l'ATT di un {{value}}%. Durante il combattimento, facendo entrare il personaggio in campo, quest'ultimo infligge DAN ad area agli avversari vicini pari a un {{value}}% del suo ATT. Quest'effetto può innescarsi una volta ogni 14 s. L'effetto Scintilla rivitalizzante termina quando il personaggio è rimasto in campo per più di 10 s.",
+            "ru": "Экипированный персонаж, находясь вне поля боя не менее 5 сек., получает Искру возрождения: сила атаки повышается на {{value}}%. В бою при выходе на поле наносит урон по площади врагам поблизости, равный {{value}}% от силы атаки экипированного персонажа. Такой эффект может возникнуть один раз в 14 сек. Если экипированный персонаж находится на поле боя свыше 10 сек., то Искра возрождения снимается.",
+            "es": "Tras permanecer en tu equipo pero no en uso durante al menos 5 s, el portador de esta arma obtiene el efecto de “chispa revitalizante”, el cual aumenta su ATQ en un {{value}}%. Al cambiar al portador estando en combate, infligirá a los enemigos cercanos Daño en el AdE equivalente al {{value}}% de su ATQ. Este efecto solo puede activarse una vez cada 14 s. Si el portador permanece en uso durante más de 10 s, el efecto de chispa revitalizante se anulará.",
+            "pt": "Após o portador ficar fora de campo por pelo menos 5s, obtém o efeito \"Faísca do Renascimento\": aumenta o ATQ em {{value}}%. Em combate, ao entrar em campo, causa Dano em uma AdE equivalente a {{value}}% do ATQ do portador nos inimigos próximos. Este efeito pode ser desencadeado no máximo 1 vez a cada 14s. O efeito Faísca do Renascimento será removido após o personagem ficar ativo mais de 10s."
+        },
+        "substat": "er",
+        "level_1": {
+            "base_attack": 42,
+            "substat_value": "10.0%"
+        },
+        "level_max": {
+            "base_attack": 510,
+            "substat_value": "45.9%"
+        },
+        "r1": [
+            20,
+            280
+        ],
+        "r2": [
+            25,
+            350
+        ],
+        "r3": [
+            30,
+            420
+        ],
+        "r4": [
+            35,
+            490
+        ],
+        "r5": [
+            40,
+            560
+        ]
+    },
+    "torrents-of-spring": {
+        "rarity": 5,
+        "version_released": "7.3",
+        "passive": {
+            "en": "The equipping character's ATK is increased by {{value}}%, and they gain \"Attendant's Measure\" for 15s: When their Electro attacks hit opponents, the Stellar-Conduct reaction DMG dealt by the active party member is increased by {{value}}%. While this effect is active, hits from the equipping character's attacks that trigger Stellar-Conduct or are considered to deal Stellar-Conduct reaction DMG enhance the effect, granting the equipping character an additional {{value}}% ATK and the active party member an additional {{value}}% Stellar-Conduct reaction DMG bonus. These effects can be triggered even when the equipping character is off-field.",
+            "fr": "Augmente l'ATQ du personnage équipé de l'arme de {{value}}%. Si une attaque Électro du personnage équipé de l'arme touche un ennemi, il obtient l'effet Mesure du service pendant 15 s : augmente les DGT de réaction d'Astroconduction infligés par votre personnage déployé de {{value}}%. Pendant la durée de l'effet, les réactions d'Astroconduction déclenchées par le personnage équipé de l'arme et ses attaques touchant un ennemi et infligeant des DGT considérés comme des DGT de réaction d'Astroconduction renforcent l'effet : augmente l'ATQ du personnage équipé de l'arme de {{value}}% supplémentaires et les DGT de réaction d'Astroconduction infligés par votre personnage déployé de {{value}}% supplémentaires. Les effets susmentionnés peuvent être déclenchés même si le personnage équipé de l'arme fait partie de l'équipe mais n'est pas déployé.",
+            "de": "Erhöht den ANG des Trägers um {{value}}%. Verleiht, wenn ein Elektro-Angriff des Trägers einen Gegner trifft, 15 s lang „Gebot der Dienerin“: Erhöht den vom aktuellen Truppenmitglied mit der Reaktion Stellar-Supraleiter verursachten Schaden um {{value}}%. Verstärkt, wenn während der Dauer dieses Effekts der Träger die Reaktion Stellar-Supraleiter auslöst oder ein Angriff des Trägers, der als Schaden der Reaktion Stellar-Supraleiter gewertet wird, einen Gegner trifft, den oben genannten Effekt: Erhöht den ANG des Trägers zusätzlich um {{value}}% und den vom aktuellen Truppenmitglied mit der Reaktion Stellar-Supraleiter verursachten Schaden zusätzlich um {{value}}%. Dieser Effekt kann auch ausgelöst werden, wenn der Träger inaktiv in der Truppe ist.",
+            "it": "L'ATT aumenta di un {{value}}%. Il personaggio che equipaggia l'arma ottiene l'effetto \"Misura dell'assistente\" per 15 s, che aumenta di un {{value}}% i DAN da reazione di Astroconduzione inflitti dal membro attivo del gruppo quando gli attacchi di Electro del personaggio che equipaggia l'arma colpiscono gli avversari. Mentre quest'effetto è attivo, quando il personaggio che equipaggia l'arma colpisce un nemico con attacchi che innescano Astroconduzione o che infliggono DAN considerati DAN da reazione di Astroconduzione, l'effetto viene potenziato, aumentando l'ATT del personaggio che equipaggia l'arma di un ulteriore {{value}}% e il bonus DAN da reazione di Astroconduzione del membro attivo del gruppo di un {{value}}% aggiuntivo. Questi effetti possono attivarsi anche quando il personaggio che equipaggia l'arma non è in campo.",
+            "ru": "Сила атаки экипированного персонажа увеличивается на {{value}}%. При попадании Электро атакой по врагу экипированный персонаж на 15 сек. получает Меру горничной: урон Звёздного проводника активного персонажа отряда повышается на {{value}}%. Если во время действия эффекта экипированный персонаж вызывает реакцию Звёздный проводник или поражает врага атакой, урон которой считается уроном Звёздного проводника, то этот эффект получает усиление: сила атаки экипированного персонажа дополнительно увеличивается на {{value}}%, а урон Звёздного проводника активного персонажа отряда дополнительно повышается на {{value}}%. Эти эффекты срабатывают, даже когда экипированный персонаж не на поле боя.",
+            "es": "Aumenta en un {{value}}% el ATQ del portador de esta arma. Cuando el portador golpee a un enemigo con un ataque Electro, obtendrá durante 15 s el efecto de “compás de la sirvienta”, el cual aumenta en un {{value}}% el daño de Superconductor Estelar infligido por el personaje en uso del equipo. Mientras este efecto esté activo, cuando el portador cause una reacción de Superconductor Estelar o golpee a un enemigo con un ataque que inflija daño considerado como daño de Superconductor Estelar, los anteriores efectos se fortalecerán, de manera que el ATQ del portador aumentará en un {{value}}% adicional, y el daño de Superconductor Estelar infligido por el personaje en uso del equipo aumentará en un {{value}}% adicional. Estos efectos se pueden activar incluso cuando el portador de esta arma está en tu equipo pero no en uso.",
+            "pt": "Aumenta o ATQ do portador em {{value}}%. Quando o ataque do portador Electro atingir um inimigo, obtém \"Etiqueta do Servente\" por 15s: aumenta o Dano de Supercondutor Estelar do personagem ativo em {{value}}%. Enquanto o efeito durar, se o portador causar Reação de Supercondutor Estelar ou atingir um inimigo com um ataque que cause Dano considerado de Supercondutor Estelar, receberá um fortalecimento adicional: aumenta o ATQ do portador em mais {{value}}%, e aumenta o Dano de Supercondutor Estelar do personagem ativo em mais {{value}}%. Esses efeitos podem ser desencadeados mesmo quando o portador não for o personagem ativo."
+        },
+        "substat": "atk%",
+        "level_1": {
+            "base_attack": 49,
+            "substat_value": "3.6%%"
+        },
+        "level_max": {
+            "base_attack": 741,
+            "substat_value": "16.5%"
+        },
+        "r1": [
+            16,
+            20,
+            16,
+            20
+        ],
+        "r2": [
+            20,
+            25,
+            20,
+            25
+        ],
+        "r3": [
+            24,
+            30,
+            24,
+            30
+        ],
+        "r4": [
+            28,
+            35,
+            28,
+            35
+        ],
+        "r5": [
+            32,
+            40,
+            32,
+            40
+        ]
     }
 }
