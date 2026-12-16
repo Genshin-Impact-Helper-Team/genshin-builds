@@ -3,14 +3,10 @@
         {
             "items": [
                 {
-                    "name": ""
-                }
-            ]
-        },
-        {
-            "items": [
+                    "name": "burst"
+                },
                 {
-                    "name": ""
+                    "name": "skill"
                 }
             ]
         }

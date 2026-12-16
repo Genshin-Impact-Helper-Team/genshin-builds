@@ -1,0 +1,45 @@
+{
+    "name": {
+        "en": "Shield & Buff Support"
+    },
+    "notes": [
+        {
+            "en": "[[character:danica]] is a support character who relies on her [[ability:burst]] to buff allies, her [[ability:skill]] to shred enemy [[element:electro]] resistances, and her Special [[ability:skill]] to shield allies, while also performing coordinated attacks off-field."
+        },
+        {
+            "en": "After using her [[ability:skill]] and swapping [[character:danica]] off-field, having her teammates perform [[element:electro]] or [[element:cryo]] will let her accumulate Will to Cleanse in which, when at maximum, allows her to be swapped back in to create a shield and enter **Maid: Royal Guard** form."
+        },
+        {
+            "en": "While in **Maid: Royal Guard** form, using her [[ability:burst]] will allow her to buff the entire team's ATK, based on [[character:danica]]'s ATK."
+        },
+        {
+            "en": "In addition, while under a [[ability:polestar-field]], she can additionally shred enemy [[element:cryo]] resistances, and her [[ability:electro]] resistance shredding is enhanced. For these reasons, [[character:danica]] is best played in a [[element:stellar-conduct]] team."
+        }
+    ],
+    "tips": [
+        {
+            "title": {
+                "en": "Will to Cleanse: Indicator"
+            },
+            "content": {
+                "en": "When [[character:danica]] has achieved maximum Will to Cleanse, her special resource, her icon and nameplate will become a glowy [[element:electro]]-like purple. If she is swapped back on the field, she will automatically use her Special [[ability:skill]]: Will to Protect."
+            }
+        },
+        {
+            "title": {
+                "en": "[[character:danica]]'s [C1]: Energy"
+            },
+            "content": {
+                "en": "[[character:danica]]'s [C1] allows her to restore 20 Energy whenever she uses her Special [[ability:skill]], significantly reducing her energy requirements. This has a cooldown of 14 secnods."
+            }
+        },
+        {
+            "title": {
+                "en": "ATK Buff Duration"
+            },
+            "content": {
+                "en": "The duration of [[character:danica]]'s ATK buff lasts slightly longer than the cooldown of her [[ability:burst]], meaning it's possible to have 100% uptime on the buff."
+            }
+        }
+    ]
+}
