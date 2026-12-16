@@ -1,5 +1,8 @@
 {
-  "weapon": "bow",
-  "last_updated": "WIP",
-  "version_released": "7.3"
+    "weapon": "bow",
+    "last_updated": "WIP",
+    "version_released": "7.3",
+    "alt_names": [
+        "tsaritsa"
+    ]
 }

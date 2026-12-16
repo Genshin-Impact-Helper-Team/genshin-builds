@@ -14,6 +14,7 @@ import {
     toTitleCase,
 } from './content';
 import { getLocale, t } from './i18n';
+import { languageCodes } from './languages';
 import { collectNotes, collectSectionNotes, collectStatNotes } from './notes';
 import { TranslationHelper } from './translator';
 import type { WeaponPassiveText } from './weapon-passive';
@@ -75,6 +76,21 @@ const weaponDataPath = path.resolve('src/data/weapons');
 const artifactSetDataPath = path.resolve(
     'src/data/artifacts/artifact_sets.json',
 );
+
+/**
+ * Translates metadata alternative-name IDs for every supported language.
+ */
+export function translateCharacterAltNames(altNames: string[] = []) {
+    return [
+        ...new Set(
+            altNames.flatMap((id) =>
+                languageCodes.map((lang) =>
+                    t(getLocale(lang), 'character', id, 'metadata.json', false),
+                ),
+            ),
+        ),
+    ];
+}
 
 /**
  * Renders Markdown text to HTML.
@@ -854,6 +870,7 @@ export function getCharacterPageData({
     );
 
     const metadata = loadJSON(foundPath.path, 'metadata.json');
+    const altNames = translateCharacterAltNames(metadata.alt_names ?? []);
     const defaultLastUpdated = normalizeVersion(metadata.last_updated);
     const assetContext = {
         element: foundPath.element,
@@ -895,6 +912,7 @@ export function getCharacterPageData({
                 ? translatedCharacterName
                 : toTitleCase(contentSlug),
         metadata: metadataWithAssets,
+        altNames,
         element: foundPath.element,
         lang: currentLang,
         locale,

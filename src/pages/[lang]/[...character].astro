@@ -25,7 +25,16 @@ try {
   throw error;
 }
 
-const { characterSlug, characterName, metadata, element, lang: currentLang, locale, builds, warnings } = pageData;
+const {
+  characterSlug,
+  characterName,
+  metadata,
+  element,
+  lang: currentLang,
+  locale,
+  builds,
+  altNames,
+} = pageData;
 
 const defaultBuildSlug =
   builds.find((build) => build.isBest && !build.isWip)?.slug ?? builds.find((build) => !build.isWip)?.slug;
@@ -69,6 +78,9 @@ const noteMarkerExplanation = t(locale, 'ui', 'Note marker explanation', undefin
     hasCalculations: hasBuildCalculations(build.buildNote),
   }))}
 >
+  {altNames.length > 0 && (
+    <span data-pagefind-meta={`aliases:${altNames.join(' ')}`} />
+  )}
   <div class="character-builds-layout" data-default-build={defaultBuildSlug}>
     {
       builds.map((build) => {

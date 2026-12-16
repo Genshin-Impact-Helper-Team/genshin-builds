@@ -16,7 +16,8 @@ src/content/<element>/<rarity>/<character>/metadata.json
 {
   "weapon": "bow",
   "last_updated": "5.7",
-  "version_released": "3.3"
+  "version_released": "3.3",
+  "alt_names": ["tsaritsa"]
 }
 ```
 
@@ -33,6 +34,9 @@ src/content/<element>/<rarity>/<character>/metadata.json
 - `version_released`: Character release version from the official HoYoWiki,
   used by the home page `Release date - Newest` sort. Use the changelog format
   for Luna versions, such as `6.6 / Luna VII`.
+- `alt_names`: A list of alternative names to find the character in the website searches.
+  tHIS works as a token an should be translated in `src/i18n/<lang>/characters.json` for every
+  language.
 
 ## Recently Updated Filter
 

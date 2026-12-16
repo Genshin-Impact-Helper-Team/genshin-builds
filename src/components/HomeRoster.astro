@@ -75,6 +75,9 @@ const rosterCharacters = characters.map(getCharacterViewModel);
             data-last-updated={character.lastUpdated}
             data-name={character.name}
             data-recent-updated={character.isRecentlyUpdated ? 'true' : 'false'}
+            data-search-name={
+              [character.name, ...(character.altNames ?? [])].join(' ')
+            }
             data-rarity={character.rarity}
             data-rarity-label={character.rarityLabel}
             data-version-released={character.versionReleased}

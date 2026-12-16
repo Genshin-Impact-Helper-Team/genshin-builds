@@ -8,6 +8,7 @@ import { resolveCharacterAssetImage } from './character-assets';
 import { normalizeVersion, readJSONFile, toTitleCase } from './content';
 import { getCharacterBuilds, getContentCharacters } from './content-tree';
 import { getLocale } from './i18n';
+import { translateCharacterAltNames } from './character-page';
 import { TranslationHelper } from './translator';
 
 function parseVersionParts(version: string) {
@@ -129,6 +130,7 @@ export function getHomePageData(lang = 'en') {
         element,
         rarity,
         weapon: metadata.weapon,
+        altNames: translateCharacterAltNames(metadata.alt_names ?? []),
         lastUpdated: newestLastUpdated,
         versionReleased,
         hasMultipleLastUpdated: distinctBuildLastUpdatedValues.size > 1,
