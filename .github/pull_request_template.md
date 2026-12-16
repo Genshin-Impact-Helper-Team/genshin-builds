@@ -14,9 +14,8 @@
 
 If you changed a note that was already translated / Added a new section that needs translating:
 
-- [ ] The necessary language tags are present on the PR
-- [ ] The old translations are removed
-- [ ] The translator notes section below tags the corresponding teams
+- [ ] The necessary language tags are present on the PR: only add the tags whose languages were already present in the files: if it was already translated it FR & IT but not PT, dont add the PT tag
+- [ ] The old translations are removed if the meaning changed in english
 - [ ] The translator notes section below describes the changes that needs translation
 
 ## Translator notes

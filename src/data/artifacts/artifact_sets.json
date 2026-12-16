@@ -1599,5 +1599,63 @@
             "ru": "На 12 сек. после того как экипированный персонаж активирует реакции Звёздного блеска или наносит ими урон, его сила атаки повышается на 12%, а урон реакций Звёздного блеска всех персонажей отряда поблизости увеличивается на 50%. Перечисленные эффекты могут возникнуть, даже если экипированный персонаж не находится на поле боя. Бонусы урона одноимённых наборов артефактов не суммируются.",
             "pt": "Nos 12s após o portador desencadear Brilho Estelar ou causar Dano de Brilho Estelar, aumenta o ATQ em 12% e o Dano de Brilho Estelar de todos os membros próximos da equipe em 50%. Esse efeito pode ser desencadeado mesmo quando o portador não for o personagem ativo. O efeito de bônus de Dano de conjuntos de Artefatos iguais não acumula."
         }
+    },
+    "epochal-advent": {
+        "rarity": 5,
+        "version_released": "7.3",
+        "tags": [
+            "atk-set",
+            "skill",
+            "burst",
+            "na",
+            "cr",
+            "cryo",
+            "stellar"
+        ],
+        "2p": {
+            "en": "ATK +18%.",
+            "fr": "Augmente l'ATQ de 18 %.",
+            "de": "Erhöht den ANG um 18 %.",
+            "it": "ATT +18%.",
+            "ru": "Увеличивает силу атаки на 18%.",
+            "es": "ATQ +18%.",
+            "pt": "ATQ +18%"
+        },
+        "4p": {
+            "en": "The equipping character gains 1 Starspark when they use an Elemental Skill, Elemental Burst, or perform a Normal Attack. Up to 2 Starsparks can be held at once. The equipping character gains Undying Radiance while holding at least 1 Starspark. This effect increases the CRIT Rate of their Cryo DMG by 20%, with an additional 20% CRIT Rate if that DMG is Stellar Glimmer reaction DMG. The equipping character loses 1 Starspark every 3s while on the field. Undying Radiance ends when all Starsparks are extinguished.",
+            "fr": "Lorsque le personnage équipé de l'artéfact utilise une compétence élémentaire, un déchaînement élémentaire ou une attaque normale, il obtient une étincelle stellaire, jusqu'à un maximum de 2 étincelles. Avec des étincelles stellaires, le personnage équipé de l'artéfact obtient l'effet Éclat éternel : augmente le taux CRIT des DGT Cryo infligés de 20 %, avec une augmentation supplémentaire de 20 % si les DGT sont des DGT de réaction astrale. Le personnage équipé de l'artéfact perd une étincelle stellaire toutes les 3 s lorsqu'il est sur le terrain, l'éclat éternel prenant fin lorsque toutes les étincelles ont été consommées.",
+            "de": "Verleiht dem Träger, wenn er eine Elementarfähigkeit, Spezialfähigkeit oder einen Standardangriff anwendet, 1 Stapelung „Sternenfunke“, max. 2 Stapelungen. Verleiht dem Träger, solange er über Stapelungen von „Sternenfunke“ verfügt, „Unvergängliches Licht“: Erhöht die KT des verursachten Kryo-Schadens um 20 %. Erhöht, wenn es sich bei diesem Schaden um Schaden durch eine Stellarfunkeln-Reaktion handelt, die KT zusätzlich um 20 %. Entfernt, wenn sich der Träger aktiv auf dem Feld befindet, alle 3 s eine Stapelung „Sternenfunke“ und entfernt „Unvergängliches Licht“, sobald alle Stapelungen „Sternenfunke“ entfernt sind.",
+            "it": "Il personaggio che equipaggia il set ottiene 1 Scintilla astrale quando esegue un attacco normale, un'abilità elementale o un Tripudio elementale. Può accumulare fino a 2 Scintille astrali alla volta. Il personaggio ottiene Radiosità immortale finché possiede almeno 1 Scintilla astrale. Quest'effetto aumenta di un 20% il tasso di CRIT dei DAN da Cryo inflitti dal personaggio, con un ulteriore 20% di aumento se sono DAN da reazione di Barlume astrale. Il personaggio che equipaggia il set perde 1 Scintilla astrale ogni 3 s mentre è in campo. Radiosità immortale termina quando tutte le Scintille astrali si estinguono.",
+            "ru": "Экипированный персонаж, применяя элементальный навык, взрыв стихии или обычную атаку, получает 1 Звёздную искру. Можно иметь до 2 Звёздных искр одновременно. Экипированный персонаж со Звёздной искрой получает Вечное сияние: шанс крит. попадания его Крио урона увеличивается на 20%. Если этот урон является уроном реакций Звёздного блеска, то шанс крит. попадания дополнительно увеличивается на 20%. Экипированный персонаж, находясь на поле, теряет 1 Звёздную искру каждые 3 сек. Когда все Звёздные искры гаснут, Вечное сияние снимается.",
+            "es": "Cuando el portador de este conjunto use una Habilidad Elemental, una Habilidad Definitiva o realice un Ataque Normal, obtendrá una “chispa astral”, acumulable hasta un máximo de dos. Al tener al menos una chispa astral, el portador obtendrá el efecto de “luz inextinguible”, el cual aumenta en un 20% la Prob. CRIT del Daño Cryo infligido. Si dicho daño es daño de Destello Estelar, la Prob. CRIT aumentará en un 20% adicional. Mientras el portador esté en uso, cada 3 s se eliminará una chispa astral, y cuando todas ellas se hayan apagado, el efecto de luz inextinguible se anulará.",
+            "pt": "Quando o portador lançar a Habilidade Elemental, Supremo ou Ataque Normal, obtém 1 de Estrela de Fogo. Pode possuir até 2. Ao possuir Estrela de Fogo, o portador obtém Luz Inextinguível: aumenta a Taxa CRIT do Dano Cryo causado em 20%. Se esse Dano for considerado Dano de Reação de Brilho Estelar, aumenta a Taxa CRIT em mais 20%. Quando o portador for o personagem ativo, removerá 1 acúmulo de Estrela de Fogo a cada 3s. Depois que todas as Estrelas de Fogo apagarem, removerá o efeito Luz Inextinguível."
+        }
+    },
+    "empyrean-sojourn": {
+        "rarity": 5,
+        "version_released": "7.3",
+        "tags": [
+            "er-set",
+            "skill",
+            "burst"
+        ],
+        "2p": {
+            "en": "Energy Recharge +20%.",
+            "fr": "Augmente la recharge d'énergie de 20 %.",
+            "de": "Erhöht die Aufladerate um 20 %.",
+            "it": "Ricarica d'energia +20%.",
+            "ru": "Увеличивает скорость восстановления энергии на 20%.",
+            "es": "Recarga de Energía +20%.",
+            "pt": "Recarga de Energia +20%"
+        },
+        "4p": {
+            "en": "Increases the equipping character's Elemental Skill and Elemental Burst DMG by 25%.<br>This may gain completely new blessings once the Xiao Lanterns rise high in the sky once more...",
+            "fr": "Augmente les DGT infligés par les compétences et déchaînements élémentaires du personnage équipé de l'artéfact de 25 %.<br>Cela pourrait apporter des bénédictions totalement inédites une fois que les lanternes célestes s'élèveront de nouveau haut dans le ciel...",
+            "de": "Erhöht den durch die Elementarfähigkeit und Spezialfähigkeit des Trägers verursachten Schaden um 25 %.<br>Wenn die Laterne erneut aufsteigt, erhältst du möglicherweise einen völlig neuen Schutz ...",
+            "it": "Aumenta di un 25% i DAN da abilità elementale e da Tripudio elementale del personaggio che equipaggia il set.<br>Quando le lanterne Xiao solcheranno ancora il cielo, questo set potrebbe ricevere nuove benedizioni...",
+            "ru": "Урон элементального навыка и взрыва стихии экипированного персонажа повышается на 25%.<br>Когда небесные фонари вновь поднимутся в небо, могут появиться новые благословения...",
+            "es": "Aumenta en un 25% el daño de la Habilidad Elemental y Definitiva del portador de este conjunto.<br>Tal vez otorgue una nueva bendición cuando las linternas celestes vuelvan a elevarse en el cielo...",
+            "pt": "Aumenta o Dano da Habilidade Elemental e do Supremo do portador em 25%.<br>Quando a Lanterna Celeste ascender novamente, talvez possua uma nova bênção..."
+        }
     }
 }
