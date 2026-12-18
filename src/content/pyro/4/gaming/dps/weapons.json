@@ -87,7 +87,14 @@
         },
         {
             "items": [
-                "tidal-shadow",
+                {
+                    "name": "tidal-shadow",
+                    "refinement": 5
+                }
+            ]
+        },
+        {
+            "items": [
                 {
                     "name": "ultimate-overlords-mega-magic-sword",
                     "refinement": 5,
