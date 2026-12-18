@@ -23,6 +23,17 @@
                             "pieces": 4
                         }
                     ]
+                },
+                {
+                    "items": [
+                        {
+                            "name": "celestial-gift",
+                            "pieces": 4,
+                            "note": {
+                                "en": "Often used on [[character:albedo]] if there is no other suitable holder in Hexerei teams."
+                            }
+                        }
+                    ]
                 }
             ]
         },
