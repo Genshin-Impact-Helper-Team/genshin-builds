@@ -5,6 +5,11 @@
             "version": "7.2",
             "entries": [
                 {
+                    "date": "December 18, 2026",
+                    "changes": "Small Albedo section update.",
+                    "appliedBy": "Quincy"
+                },
+                {
                     "date": "December 13, 2026",
                     "changes": "Added better notes to Aino, Support Columbina and Nilou's sections, thank you Rei for your contribution!",
                     "appliedBy": "Plo, Rei"
