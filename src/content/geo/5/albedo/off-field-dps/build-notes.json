@@ -12,7 +12,7 @@
     },
     "notes": [
         {
-            "en": "[[character:albedo]] is a [[stat:def]]-scaling Off-Field DPS who deals damage with his [[ability:skill]]. He is often used in Hexerei teams where his damage is enhanced and he gains the ability to buff DMG% based on his Total [[stat:def]]. His [[ability:skill]] deals damage to enemies within characters deal damage; note that this does not work on shielded enemies. His [[ability:burst]] deals some damage and increases the team's [[stat:em]] by 125. However, this is typically not worth using outside of niche scenarios until **[C2]** because it scales on [[stat:atk]] unlike the rest of his damage."
+            "en": "[[character:albedo]] is a [[stat:def]]-scaling Off-Field DPS who deals damage with his [[ability:skill]]. He is often used in Hexerei teams where his damage is enhanced and he gains the ability to buff DMG% based on his Total [[stat:def]]. His [[ability:skill]] deals damage to enemies within its radius when other characters deal damage; note that this does not work on shielded enemies. His [[ability:burst]] deals some damage and increases the team's [[stat:em]] by 125. However, this is typically not worth using outside of niche scenarios until **[C2]** because it scales on [[stat:atk]] unlike the rest of his damage."
         },
         {
             "en": "Casting [[character:albedo]]'s [[ability:skill]] on top of a boss will summon a Silver Isotoma, which preserves its function, as long as the initial cast hits the opponent.",
