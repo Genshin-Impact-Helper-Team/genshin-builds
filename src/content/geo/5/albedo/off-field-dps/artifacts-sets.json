@@ -30,8 +30,9 @@
                             "name": "celestial-gift",
                             "pieces": 4,
                             "note": {
-                                "en": "Often used on [[character:albedo]] if there is no other suitable holder in Hexerei teams.",
-                                "ru": "Нередко используется на [[character:albedo]], если в отряде Ведьмовства нет другого подходящего носителя."
+                                "en": "Often used on [[character:albedo]] if there is no other suitable holder in [[ability:hexerei]] teams.",
+                                "fr": "Souvent utilisé sur [[character:albedo]] lorsque personne d'autre de l'équipe ne peut le porter en [[ability:hexerei]].",
+                                "ru": "Нередко используется на [[character:albedo]], если в отряде [[ability:hexerei|Ведьмовства]] нет другого подходящего носителя."
                             }
                         }
                     ]
