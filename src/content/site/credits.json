@@ -12,8 +12,8 @@
             "itsnotyourcall"
         ],
         "ru": [
-            "Finnyke",
-            "Anaana"
+            "finnyke",
+            "anaana"
         ]
     },
     "sections": [
@@ -190,7 +190,7 @@
             "fr": "Si vous avez un commentaire, une question ou suggestion, merci d'utiliser",
             "es": "Si tienes alguna sugerencia, preguntas o quieres hacer un comentario utiliza",
             "it": "Per qualunque feedback, domanda o commento si prega utilizzare",
-            "ru": "Если у вас есть отзывы, вопросы или комментарии, пожалуйста, заполните"
+            "ru": "Если у вас есть отзывы, вопросы или комментарии, пожалуйста, заполните форму:"
         },
         "translatorTitle": {
             "en": "Translator",
