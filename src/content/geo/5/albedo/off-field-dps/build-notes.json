@@ -12,13 +12,14 @@
     },
     "notes": [
         {
-            "en": "[[character:albedo]] is a [[stat:def]]-scaling Off-Field DPS who deals damage with his [[ability:skill]]. He is often used in Hexerei teams where his damage is enhanced and he gains the ability to buff DMG% based on his Total [[stat:def]]. His [[ability:skill]] deals damage to enemies within characters deal damage; note that this does not work on shielded enemies. His [[ability:burst]] deals some damage and increases the team's [[stat:em]] by 125. However, this is typically not worth using outside of niche scenarios until **[C2]** because it scales on [[stat:atk]] unlike the rest of his damage."
+            "en": "[[character:albedo]] is a [[stat:def]]-scaling Off-Field DPS who deals damage with his [[ability:skill]]. He is often used in Hexerei teams where his damage is enhanced and he gains the ability to buff DMG% based on his Total [[stat:def]]. His [[ability:skill]] deals damage to enemies within characters deal damage; note that this does not work on shielded enemies. His [[ability:burst]] deals some damage and increases the team's [[stat:em]] by 125. However, this is typically not worth using outside of niche scenarios until **[C2]** because it scales on [[stat:atk]] unlike the rest of his damage.",
+            "ru": "[[character:albedo]] - карманный ДД, который играет от Защиты% и наносит урон в основном своим [[ability:skill|Элементальным навыком]]. Как правило, он используется в отрядах с активным эффектом Ведьмовства, который увеличивает его личный урон и позволяет ему раздавать бонусы членам отряда (объём усилений зависит от его Защиты). [[ability:skill]] Альбедо наносит урон тогда, когда противники в зоне его действия получают урон от членов отряда (обратите внимание, что эффект не активируется, если враг под щитом). [[ability:burst]] также наносит некоторый урон, а также увеличивает [[stat:em|МС]] отряда на 125 единиц. Однако урон Взрыва стихии зависит от Силы атаки, и до **[C2]** его не стоит использовать вне особых случаев."
         },
         {
             "en": "Casting [[character:albedo]]'s [[ability:skill]] on top of a boss will summon a Silver Isotoma, which preserves its function, as long as the initial cast hits the opponent.",
             "fr": "Lancer le [[ability:skill]] de [[character:albedo]] sur un boss invoquera une Germe éphémère tant que le lancement initial touche l'adversaire.",
             "it": "L'utilizzo dell'[[ability:skill]] di [[character:albedo]] sopra ad un boss evocherà un Isotoma argento a condizione che l'attivazione iniziale dell'[[ability:skill]] colpisca un nemico.",
-            "ru": "Использование [[ability:skill|Элементального навыка]] поверх босса сразу же призывает Цветок серебра, если первый удар попадает по противнику."
+            "ru": "Использование [[ability:skill|Элементального навыка]] поверх босса сразу же призывает Цветок серебра, если первый удар навыка попадает по противнику."
         }
     ]
 }

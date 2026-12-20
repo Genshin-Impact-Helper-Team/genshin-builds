@@ -21,7 +21,8 @@
                     "note": {
                         "en": "Ranking assumes 3 stacks of the passive. [[note:r5-similar]] **[[weapon:verdict]]**.",
                         "fr": "Le classement suppose 3 cumuls du passif. [[note:r5-similar]] **[[weapon:verdict]]**.",
-                        "it": "La posizione in classifica presuppone 3 accumuli della passiva. [[note:r5-similar]] **[[weapon:verdict]]**."
+                        "it": "La posizione in classifica presuppone 3 accumuli della passiva. [[note:r5-similar]] **[[weapon:verdict]]**.",
+                        "ru": "Предполагается наличие 3 уровней Пассивной способности оружия. [[note:r5-similar]] **[[weapon:verdict|Вердикту]]**."
                     }
                 }
             ]
@@ -111,7 +112,7 @@
                         "en": "[[stat:er]] weapons gain value the higher [[character:gaming]]'s Energy requirements are, typically before [[character:gaming]] is **[C4]**.",
                         "fr": "Les armes [[stat:er]] gagnent en valeur au fur et à mesure que les besoins en énergie de [[character:gaming]] augmentent, généralement avant que [[character:gaming]] soit **[C4]**.",
                         "it": "Più sono alti i requisiti di [[stat:er]] di [[character:gaming]], specialmente prima della **[C4]**, più le armi con [[stat:er]] acquistano valore.",
-                        "ru": "Оружие с ВЭ показывает себя тем лучше, чем больше потребность Ка Мина в ВЭ. Наиболее актуально до [C4]."
+                        "ru": "Оружие с ВЭ показывает себя тем лучше, чем больше потребность Ка Мина в ВЭ. Наиболее актуально до **[C4]**."
                     }
                 }
             ]
