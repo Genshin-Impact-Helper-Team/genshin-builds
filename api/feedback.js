@@ -1,6 +1,6 @@
 const GITHUB_API = 'https://api.github.com';
 const GITHUB_API_VERSION = '2026-03-10';
-const FEEDBACK_TYPES = ['Bug', 'Suggestion', 'Translation Issue', 'Other'];
+const FEEDBACK_TYPES = ['Bug', 'Suggestion', 'Translation Issue', 'Other', 'Request'];
 const DEFAULT_REPOSITORY = 'Genshin-Impact-Helper-Team/genshin-builds';
 const DEFAULT_PROJECT_OWNER = 'Genshin-Impact-Helper-Team';
 const DEFAULT_LABEL = 'Feedback Form';
