@@ -62,6 +62,7 @@
         {
             "items": [
                 "wolfs-gravestone",
+                "torrents-of-spring",
                 {
                     "name": "the-unforged",
                     "note": {
@@ -118,6 +119,16 @@
                         "fr": "Si la [[stat:er]] offerte par cette arme est utile, elle peut peut devenir similaire à **[[weapon:tidal-shadow]]**.",
                         "it": "Se la [[stat:er]] fornita da quest'arma è utile, può avere prestazioni simili a **[[weapon:tidal-shadow]]**.",
                         "ru": "Если [[stat:er]] на этом оружии полезно, оно соответствует **[[weapon:tidal-shadow|Тени волны]]**."
+                    }
+                },
+                {
+                    "name": "blazing-lionfang",
+                    "refinement": 5,
+                    "note": {
+                        "en": "If the [[stat:er]] provided by this weapon is useful, it can perform similarly to **[[weapon:song-of-broken-pines]]**.",
+                        "fr": "Si la [[stat:er]] offerte par cette arme est utile, elle peut peut devenir similaire à **[[weapon:song-of-broken-pines]]**.",
+                        "it": "Se la [[stat:er]] fornita da quest'arma è utile, può avere prestazioni simili a **[[weapon:song-of-broken-pines]]**.",
+                        "ru": "Если [[stat:er]] на этом оружии полезно, оно соответствует **[[weapon:song-of-broken-pines|Песни разбитых сосен]]**."
                     }
                 },
                 {
