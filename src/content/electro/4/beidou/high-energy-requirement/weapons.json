@@ -18,8 +18,8 @@
                 {
                     "name": "torrents-of-spring",
                     "note": {
-                        "en": "Assumes [[character:beidou]] can trigger [[elements:stellar-conduct]] before using [[abilities:burst]]. Best option with on-fielders who can take advantage of the [[elements:stellar-conduct]] buff.",
-                        "ru": "Предполагается, что [[character:beidou]] может закрыть [[elements:stellar-conduct]] до использования [[abilities:burst|Взрыва стихии]]. Лучший выбор в отрядах, где персонажу на поле полезен бонус к урону [[elements:stellar-conduct|Звёздного проводника]]."
+                        "en": "Assumes [[character:beidou]] can trigger [[element:stellar-conduct]] before using [[ability:burst]]. Best option with on-fielders who can take advantage of the [[element:stellar-conduct]] buff.",
+                        "ru": "Предполагается, что [[character:beidou]] может закрыть [[element:stellar-conduct]] до использования [[ability:burst|Взрыва стихии]]. Лучший выбор в отрядах, где персонажу на поле полезен бонус к урону [[element:stellar-conduct|Звёздного проводника]]."
                     }
                 },
                 "a-teaspoon-of-transcendence",
