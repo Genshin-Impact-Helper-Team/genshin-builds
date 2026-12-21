@@ -25,6 +25,10 @@
                 {
                     "name": "whiteblind",
                     "refinement": 5
+                },
+                {
+                    "name": "blazing-lionfang",
+                    "refinement": 5
                 }
             ]
         },
@@ -34,15 +38,10 @@
                     "name": "ultimate-overlords-mega-magic-sword",
                     "refinement": 5
                 },
-                "serpent-spine"
-            ]
-        },
-        {
-            "items": [
+                "serpent-spine",
                 "a-thousand-blazing-suns",
                 "a-teaspoon-of-transcendence",
-                "beacon-of-the-reed-sea",
-                "verdict"
+                "beacon-of-the-reed-sea"
             ]
         }
     ]
