@@ -28,6 +28,16 @@
                         "it": "Con quest'arma, le combo di [[ability:na|Attacchi Normali]] sono da preferire anche a **[C6]**. In team [[ability:hexerei]], può avere prestazioni migliori di **[[weapon:redhorn-stonethresher]]**.",
                         "ru": "С данным оружием комбо от [[ability:na|Обычных атак]] предпочтительнее даже на **[C6]**. С активным эффектом [[ability:hexerei|Ведьмовства]] может превосходить **[[weapon:redhorn-stonethresher]]**."
                     }
+                },
+                {
+                    "name": "blazing-lionfang",
+                    "refinement": 5,
+                    "note": {
+                        "en": "Not worth using in a [[ability:plunge]] team with [[character:xianyun]].",
+                        "fr": "N'utilisez pas cette arme si vous jouez en [[ability:plunge]] avec [[character:xianyun]].",
+                        "it": "Non utilizzare quest'arma in team basati sugli [[ability:plunge|Attacchi in picchiata]] con [[character:xianyun]].",
+                        "ru": "Не стоит использовать при игре от [[ability:plunge|Атак в падении]] с [[character:xianyun]]."
+                    }
                 }
             ]
         },
@@ -66,6 +76,7 @@
                     "refinement": 5
                 },
                 "wolfs-gravestone",
+                "torrents-of-spring",
                 {
                     "name": "ultimate-overlords-mega-magic-sword",
                     "refinement": 5

@@ -61,6 +61,7 @@
         {
             "items": [
                 "song-of-broken-pines",
+                "torrents-of-spring",
                 "wolfs-gravestone"
             ]
         },
@@ -81,7 +82,18 @@
                     }
                 },
                 {
+                    "name": "blazing-lionfang",
+                    "refinement": 5,
+                    "note": {
+                        "en": "With high [[stat:er]] requirements, this weapon can perform similarly to **[[weapon:a-thousand-blazing-suns]]**.",
+                        "fr": "Avec des besoins en [[stat:er]] élevés, cette arme devient équivalente à **[[weapon:a-thousand-blazing-suns]]**.",
+                        "it": "Se i requisiti di [[stat:er]] di Xinyan sono elevati, quest'arma puà avere prestazioni simili a **[[weapon:a-thousand-blazing-suns]]**.",
+                        "ru": "При высокой потребности в энергии соответствует **[[weapon:a-thousand-blazing-suns|Тысяче ослепительных солнц]]**."
+                    }
+                },
+                {
                     "name": "ultimate-overlords-mega-magic-sword",
+                    "refinement": 5,
                     "note": {
                         "en": "With high [[stat:er]] requirements, this weapon can perform better than **[[weapon:wolfs-gravestone]]**.",
                         "fr": "Avec des besoins en [[stat:er]] élevés, cette arme devient meilleure que **[[weapon:wolfs-gravestone]]**.",
