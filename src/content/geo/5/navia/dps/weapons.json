@@ -99,7 +99,6 @@
             "items": [
                 {
                     "name": "skyward-pride",
-                    "refinement": 5,
                     "note": {
                         "en": "If the [[stat:er]] provided by this weapon is useful, it can perform better than **[[weapon:tidal-shadow]]**.",
                         "fr": "Si la [[stat:er]] offerte par cette arme est utile, elle peut devenir meilleure que **[[weapon:tidal-shadow]]**.",
@@ -133,7 +132,6 @@
                 },
                 {
                     "name": "talking-stick",
-                    "refinement": 5,
                     "note": {
                         "en": "Assumes the passive is inactive. With the [[element:pyro]] passive active, **[[weapon:talking-stick]] [R1]** can perform on par with **[[weapon:tidal-shadow]]**, and **[[weapon:talking-stick]] [R5]** with **[[weapon:wolfs-gravestone]]**.",
                         "fr": "Suppose que le passif est inactif. Avec le passif [[element:pyro]] actif, **[[weapon:talking-stick]] [R1]** peut être équivalent à **[[weapon:tidal-shadow]]**, et **[[weapon:talking-stick]] [R5]** à **[[weapon:wolfs-gravestone]]**.",
