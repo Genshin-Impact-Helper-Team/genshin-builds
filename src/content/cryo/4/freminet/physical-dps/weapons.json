@@ -54,6 +54,7 @@
         },
         {
             "items": [
+                "torrents-of-spring",
                 {
                     "name": "skyward-pride",
                     "note": {
@@ -157,6 +158,16 @@
                         "fr": "Avec des besoins en [[stat:er]] autour de 120%, cette arme performe de manière similaire à **[[weapon:prototype-archaic]]**. Avec des besoins en [[stat:er]] élevés, elle performe de manière équivalente à **[[weapon:serpent-spine]]**.",
                         "it": "Con requisiti di [[stat:er]] di ~120%, quest'arma può avere prestazioni simili a **[[weapon:prototype-archaic]]**. Con requisiti di [[stat:er]] elevati, può avere prestazioni simili a **[[weapon:serpent-spine]]**.",
                         "ru": "При потребности ~120% ВЭ соответствует **[[weapon:prototype-archaic|Прототипу: архаичный]]**. При высокой потребностт в энергии соответствует **[[weapon:serpent-spine|Мечу драконьей кости]]**."
+                    }
+                },
+                {
+                    "name": "blazing-lionfang",
+                    "refinement": 5,
+                    "note": {
+                        "en": "With high [[stat:er]] requirements, can perform similarly to **[[weapon:serpent-spine]]**.",
+                        "fr": "Avec des besoins en [[stat:er]] élevés, elle performe de manière équivalente à **[[weapon:serpent-spine]]**.",
+                        "it": "Con requisiti di [[stat:er]] elevati, quest'arma può avere prestazioni simili a **[[weapon:serpent-spine]]**.",
+                        "ru": "При высокой потребности в энергии соответствует **[[weapon:serpent-spine|Мечу драконьей кости]]**."
                     }
                 }
             ]
