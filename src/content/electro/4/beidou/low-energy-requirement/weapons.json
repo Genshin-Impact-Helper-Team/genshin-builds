@@ -20,6 +20,7 @@
         {
             "items": [
                 "fang-of-the-mountain-king",
+                "torrents-of-spring",
                 "wolfs-gravestone",
                 "the-unforged",
                 "redhorn-stonethresher"
@@ -87,6 +88,16 @@
                         "fr": "Quand la [[stat:er]] de cette arme est utile, elle peut devenir meilleure que **[[weapon:tidal-shadow]]**.",
                         "it": "Quando la [[stat:er]] di quest'arma è utile, può avere prestazioni simili a **[[weapon:tidal-shadow]]**.",
                         "ru": "Если [[stat:er]] полезно, то данное оружие может превосходить **[[weapon:tidal-shadow]]**."
+                    }
+                },
+                {
+                    "name": "blazing-lionfang",
+                    "refinement": 5,
+                    "note": {
+                        "en": "If the [[stat:er]] provided by this weapon is useful, it can perform similarly to **[[weapon:song-of-broken-pines]]**.",
+                        "fr": "Si la [[stat:er]] offerte par cette arme est utile, elle peut peut devenir similaire à **[[weapon:song-of-broken-pines]]**.",
+                        "it": "Se la [[stat:er]] fornita da quest'arma è utile, può avere prestazioni simili a **[[weapon:song-of-broken-pines]]**.",
+                        "ru": "Если [[stat:er]] на этом оружии полезно, оно соответствует **[[weapon:song-of-broken-pines|Песни разбитых сосен]]**."
                     }
                 }
             ]
