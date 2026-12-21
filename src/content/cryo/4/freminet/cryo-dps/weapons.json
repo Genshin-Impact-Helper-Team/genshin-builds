@@ -158,6 +158,16 @@
         {
             "items": [
                 {
+                    "name": "blazing-lionfang",
+                    "refinement": 5,
+                    "note": {
+                        "en": "With high [[stat:er]] requirements, can perform similarly to **[[weapon:serpent-spine]]**.",
+                        "fr": "Avec des besoins en [[stat:er]] élevés, elle performe de manière équivalente à **[[weapon:serpent-spine]]**.",
+                        "it": "Con requisiti di [[stat:er]] elevati, quest'arma può avere prestazioni simili a **[[weapon:serpent-spine]]**.",
+                        "ru": "При высокой потребности в энергии соответствует **[[weapon:serpent-spine|Мечу драконьей кости]]**."
+                    }
+                },
+                {
                     "name": "talking-stick",
                     "note": {
                         "en": "Assumes inactive passive. With half of the passive active, it can perform similarly to **[[weapon:tidal-shadow]]**.",
