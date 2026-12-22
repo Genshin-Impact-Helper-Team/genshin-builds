@@ -5,8 +5,13 @@
             "version": "7.3",
             "entries": [
                 {
+                    "date": "December 22, 2026",
+                    "changes": "Merged Noelle'd driver section with DPS section.",
+                    "appliedBy": "Finnyke"
+                },
+                {
                     "date": "December 21, 2026",
-                    "changes": "Updated Beidou/Freminet/Navia/Noelle/Xinyan with Torrents of Spring/Blazing Lionfang",
+                    "changes": "Updated Beidou/Freminet/Navia/Noelle/Xinyan with Torrents of Spring/Blazing Lionfang.",
                     "appliedBy": "Finnyke"
                 },
                 {
