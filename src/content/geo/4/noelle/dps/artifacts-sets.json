@@ -65,7 +65,11 @@
                         "it": "Ottimale per i danni personali in team con [[character:furina]].",
                         "ru": "В отрядах с [[character:furina|Фуриной]] этот набор - лучший по личному урону."
                     }
-                },
+                }
+            ]
+        },
+        {
+            "items": [
                 {
                     "name": "archaic-petra",
                     "pieces": 4,
