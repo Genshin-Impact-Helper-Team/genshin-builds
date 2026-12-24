@@ -210,6 +210,10 @@
   color: #05331f;
 }
 
+.feedback-toast:not([data-show='true']) {
+  visibility: hidden;
+}
+
 .feedback-toast.feedback-toast [data-id='title'],
 .feedback-toast.feedback-toast [data-id='body'] {
   color: #05331f;

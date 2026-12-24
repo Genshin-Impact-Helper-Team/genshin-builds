@@ -2,6 +2,7 @@
 import '../styles/running-marginals.css';
 import '../styles/feedback-widget.scss';
 import '../styles/search-modal.scss';
+import '../styles/decorations.css';
 import { Banner } from 'webcoreui/astro';
 import FeedbackModal from './FeedbackModal.astro';
 import SearchModal from './SearchModal.astro';
@@ -16,6 +17,13 @@ type Props = {
   character?: string;
   page?: string;
 };
+
+enum Theme {
+  LNY = 'theme-lny',
+  WINTER = 'theme-winter',
+}
+
+const activeTheme: Theme | null = Theme.WINTER;
 
 const { locale, lang, character, page } = Astro.props as Props;
 
@@ -156,6 +164,37 @@ const isInfoCurrent = infoLinks.some((link) => link.isCurrent) || page === 'your
     </div>
   </div>
 </header>
+
+{
+  activeTheme && (
+    <div class:list={['decorations', activeTheme]} aria-hidden="true">
+      <span class="decoration item-4" />
+      <span class="decoration item-3" />
+      <span class="decoration item-5" />
+      <span class="decoration item-2" />
+      <span class="decoration item-6" />
+      <span class="decoration item-1" />
+      <span class="decoration item-4" />
+      <span class="decoration item-5" />
+      <span class="decoration item-3" />
+      <span class="decoration item-2" />
+      <span class="decoration item-6" />
+      <span class="decoration item-1" />
+      <span class="decoration item-4" />
+      <span class="decoration item-2" />
+      <span class="decoration item-5" />
+      <span class="decoration item-3" />
+      <span class="decoration item-6" />
+      <span class="decoration item-3" />
+      <span class="decoration item-1" />
+      <span class="decoration item-3" />
+      <span class="decoration item-5" />
+      <span class="decoration item-3" />
+      <span class="decoration item-3" />
+      <span class="decoration item-5" />
+    </div>
+  )
+}
 
 <script
   define:vars={{
