@@ -1,0 +1,224 @@
+/* -------------------------------------------------------------------------- */
+/*                                  POISTIONS                                 */
+/* -------------------------------------------------------------------------- */
+
+body {
+  isolation: isolate;
+}
+
+body:has(.decorations) .filter-bar,
+body:has(.decorations) .browser-entry {
+  background-color: rgba(12, 22, 27, 0.637);
+}
+
+body:has(.decorations) .block {
+  background-color: color-mix(in srgb, var(--bg) 50%, #00000049 50%);
+}
+
+.decorations {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.decorations > .decoration {
+  position: absolute;
+  display: block;
+  width: var(--decoration-width);
+  aspect-ratio: var(--decoration-ratio);
+  opacity: 0.4;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  rotate: var(--turn, 0deg);
+  scale: var(--scale, 1);
+}
+
+.decorations > .decoration:nth-child(1) { left: 2%; top: 3%; --turn: -14deg; --scale: 0.82; }
+.decorations > .decoration:nth-child(2) { left: 16%; top: 3%; --turn: 12deg; --scale: 0.92; }
+.decorations > .decoration:nth-child(3) { left: 72%; top: 3%; --turn: 19deg; --scale: 0.9; }
+.decorations > .decoration:nth-child(4) { left: 58%; top: 3%; --turn: 18deg; --scale: 0.88; }
+.decorations > .decoration:nth-child(5) { left: 30%; top: 3%; --turn: -8deg; --scale: 0.95; }
+.decorations > .decoration:nth-child(6) { left: 86%; top: 3%; --turn: 15deg; --scale: 0.82; }
+.decorations > .decoration:nth-child(7) { left: 44%; top: 28%; --turn: 11deg; --scale: 0.76; }
+.decorations > .decoration:nth-child(8) { left: 16%; top: 28%; --turn: 9deg; --scale: 0.78; }
+.decorations > .decoration:nth-child(9) { left: 30%; top: 28%; --turn: -9deg; --scale: 0.72; }
+.decorations > .decoration:nth-child(10) { left: 58%; top: 28%; --turn: 22deg; --scale: 0.8; }
+.decorations > .decoration:nth-child(11) { left: 86%; top: 28%; --turn: -16deg; --scale: 0.86; }
+.decorations > .decoration:nth-child(12) { left: 72%; top: 28%; --turn: 13deg; --scale: 0.74; }
+.decorations > .decoration:nth-child(13) { left: 72%; top: 54%; --turn: 18deg; --scale: 0.8; }
+.decorations > .decoration:nth-child(14) { left: 30%; top: 54%; --turn: -13deg; --scale: 0.76; }
+.decorations > .decoration:nth-child(15) { left: 58%; top: 54%; --turn: 8deg; --scale: 0.7; }
+.decorations > .decoration:nth-child(16) { left: 44%; top: 54%; --turn: 16deg; --scale: 0.88; }
+.decorations > .decoration:nth-child(17) { left: 16%; top: 54%; --turn: -9deg; --scale: 0.88; }
+.decorations > .decoration:nth-child(18) { left: 86%; top: 54%; --turn: -17deg; --scale: 0.82; }
+.decorations > .decoration:nth-child(19) { left: 16%; top: 80%; --turn: 12deg; --scale: 0.84; }
+.decorations > .decoration:nth-child(20) { left: 37%; top: 80%; --turn: -11deg; --scale: 0.9; }
+.decorations > .decoration:nth-child(21) { left: 58%; top: 80%; --turn: 14deg; --scale: 0.82; }
+.decorations > .decoration:nth-child(22) { left: 79%; top: 80%; --turn: 7deg; --scale: 0.8; }
+.decorations > .decoration:nth-child(23) { left: 3%; top: 62%; --turn: 7deg; --scale: 1; }
+.decorations > .decoration:nth-child(24) { left: 93%; top: 82%; --turn: -15deg; --scale: 1; }
+
+@media (max-width: 700px) {
+  .decorations > .decoration:nth-child(13),
+  .decorations > .decoration:nth-child(14),
+  .decorations > .decoration:nth-child(15),
+  .decorations > .decoration:nth-child(17),
+  .decorations > .decoration:nth-child(18),
+  .decorations > .decoration:nth-child(19),
+  .decorations > .decoration:nth-child(21),
+  .decorations > .decoration:nth-child(22),
+  .decorations > .decoration:nth-child(23),
+  .decorations > .decoration:nth-child(24) {
+    display: none;
+  }
+
+  .decorations > .decoration:nth-child(1) { left: 3%; top: 2%; }
+  .decorations > .decoration:nth-child(2) { left: 28%; top: 14%; }
+  .decorations > .decoration:nth-child(3) { left: 54%; top: 4%; }
+  .decorations > .decoration:nth-child(4) { left: 3%; top: 29%; }
+  .decorations > .decoration:nth-child(5) { left: 28%; top: 39%; }
+  .decorations > .decoration:nth-child(6) { left: 54%; top: 27%; }
+  .decorations > .decoration:nth-child(7) { left: 80%; top: 41%; }
+  .decorations > .decoration:nth-child(8) { left: 28%; top: 62%; }
+  .decorations > .decoration:nth-child(9) { left: 54%; top: 52%; }
+  .decorations > .decoration:nth-child(10) { left: 80%; top: 64%; }
+  .decorations > .decoration:nth-child(11) { left: 3%; top: 78%; }
+  .decorations > .decoration:nth-child(12) { left: 28%; top: 84%; }
+  .decorations > .decoration:nth-child(16) { left: 54%; top: 75%; }
+  .decorations > .decoration:nth-child(20) { left: 80%; top: 84%; }
+}
+
+/* -------------------------------------------------------------------------- */
+/*                                  LNY STUFF                                 */
+/* -------------------------------------------------------------------------- */
+
+.theme-lny > .item-1 {
+  --decoration-width: min(clamp(44px, 6.5vw, 110px), 10vw, 18vh);
+  --decoration-ratio: 1;
+  background-image: url('../assets/bg-assets/lny/smol_fireworks_blue.png');
+}
+
+.theme-lny > .item-2 {
+  --decoration-width: min(clamp(42px, 6vw, 104px), 10vw, 18vh);
+  --decoration-ratio: 1;
+  background-image: url('../assets/bg-assets/lny/smol_fireworks.png');
+}
+
+.theme-lny > .item-3 {
+  --decoration-width: min(clamp(60px, 11vw, 190px), 10vw, 18vh);
+  --decoration-ratio: 1;
+  background-image: url('../assets/bg-assets/lny/fireworks.png');
+}
+
+.theme-lny > .item-4 {
+  --decoration-width: min(clamp(60px, 10vw, 170px), 10vw, 18vh);
+  --decoration-ratio: 196 / 180;
+  background-image: url('../assets/bg-assets/lny/lantern_3.png');
+}
+
+.theme-lny > .item-5 {
+  --decoration-width: min(clamp(36px, 4.5vw, 60px), 10vw, 18vh);
+  --decoration-ratio: 68 / 60;
+  background-image: url('../assets/bg-assets/lny/lantern.png');
+}
+
+.theme-lny > .item-6 {
+  --decoration-width: min(clamp(40px, 5vw, 64px), 10vw, 18vh);
+  --decoration-ratio: 64 / 84;
+  background-image: url('../assets/bg-assets/lny/lantern_2.png');
+}
+
+@media (max-width: 700px) {
+  .theme-lny > .item-1 {
+    --decoration-width: min(clamp(42px, 16vw, 100px), 16vw, 14vh);
+  }
+
+  .theme-lny > .item-2 {
+    --decoration-width: min(clamp(42px, 16vw, 100px), 16vw, 14vh);
+  }
+
+  .theme-lny > .item-3 {
+    --decoration-width: min(clamp(48px, 16vw, 130px), 16vw, 14vh);
+  }
+
+  .theme-lny > .item-4 {
+    --decoration-width: min(clamp(44px, 16vw, 120px), 16vw, 14vh);
+  }
+
+  .theme-lny > .item-5 {
+    --decoration-width: min(clamp(42px, 16vw, 110px), 16vw, 14vh);
+  }
+
+  .theme-lny > .item-6 {
+    --decoration-width: min(clamp(38px, 16vw, 110px), 16vw, 14vh);
+  }
+}
+
+/* -------------------------------------------------------------------------- */
+/*                                WINTER STUFF                                */
+/* -------------------------------------------------------------------------- */
+
+.theme-winter > .item-1 {
+  --decoration-width: min(clamp(44px, 6.5vw, 110px), 10vw, 18vh);
+  --decoration-ratio: 1;
+  background-image: url('../assets/bg-assets/winter/snowflake_light.png');
+}
+
+.theme-winter > .item-2 {
+  --decoration-width: min(clamp(42px, 6vw, 104px), 10vw, 18vh);
+  --decoration-ratio: 1;
+  background-image: url('../assets/bg-assets/winter/snowman.png');
+}
+
+.theme-winter > .item-3 {
+  --decoration-width: min(clamp(60px, 11vw, 190px), 10vw, 18vh);
+  --decoration-ratio: 1;
+  background-image: url('../assets/bg-assets/winter/snowflake.png');
+}
+
+.theme-winter > .item-4 {
+  --decoration-width: min(clamp(60px, 10vw, 170px), 10vw, 18vh);
+  --decoration-ratio: 196 / 180;
+  background-image: url('../assets/bg-assets/winter/snowflake_big_big.png');
+}
+
+.theme-winter > .item-5 {
+  --decoration-width: min(clamp(36px, 4.5vw, 60px), 10vw, 18vh);
+  --decoration-ratio: 68 / 60;
+  background-image: url('../assets/bg-assets/winter/jackfrost.png');
+}
+
+.theme-winter > .item-6 {
+  --decoration-width: min(clamp(40px, 5vw, 64px), 10vw, 18vh);
+  --decoration-ratio: 64 / 84;
+  background-image: url('../assets/bg-assets/winter/snowflake_big.png');
+}
+
+@media (max-width: 700px) {
+  .theme-winter > .item-1 {
+    --decoration-width: min(clamp(42px, 16vw, 100px), 16vw, 14vh);
+  }
+
+  .theme-winter > .item-2 {
+    --decoration-width: min(clamp(42px, 16vw, 100px), 16vw, 14vh);
+  }
+
+  .theme-winter > .item-3 {
+    --decoration-width: min(clamp(48px, 16vw, 130px), 16vw, 14vh);
+  }
+
+  .theme-winter > .item-4 {
+    --decoration-width: min(clamp(44px, 16vw, 120px), 16vw, 14vh);
+  }
+
+  .theme-winter > .item-5 {
+    --decoration-width: min(clamp(42px, 16vw, 110px), 16vw, 14vh);
+  }
+
+  .theme-winter > .item-6 {
+    --decoration-width: min(clamp(38px, 16vw, 110px), 16vw, 14vh);
+  }
+}
