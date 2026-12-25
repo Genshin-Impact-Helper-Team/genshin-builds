@@ -779,10 +779,6 @@
   font-weight: 700;
 }
 
-.element-bold .info-popover-trigger {
-  color: inherit;
-}
-
 .note-button {
   display: inline-grid;
   min-width: 20px;
@@ -904,7 +900,7 @@
   border: 0;
   padding: 0;
   background: none;
-  color: color-mix(in srgb, #fff 82%, var(--accent) 18%);
+  color: inherit;
   cursor: pointer;
   font: inherit;
   overflow-wrap: anywhere;

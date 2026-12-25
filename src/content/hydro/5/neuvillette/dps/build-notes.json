@@ -6,16 +6,29 @@
     },
     "notes": [
         {
-            "en": "DPS [[character:neuvillette]] centers around using his [[ability:ca]]s to deal damage.",
-            "fr": "[[character:neuvillette]] DPS est centré sur l'utilisation de ses [[ability:ca]]s pour infliger des dégâts.",
-            "it": "[[character:neuvillette]] si concentra sull'uso dei suoi **Attacchi Caricati** per infliggere danni.",
-            "ru": "Основным источником урона Нёвиллета являются Заряженные атаки."
+            "en": "[[character:neuvillette]] is a DPS who uses his **[[ability:ca]]s to deal damage**. Using his [[ability:skill]] and [[ability:burst]] will respectively generate 3 and 6 droplets nearby: his [[ability:ca]] can then use up to 3 droplets at a time to load faster. When fully loaded, it will deal continuous [[element:hydro]] DMG **based on his max [[stat:hp]]**, while draining [[character:neuvillette]]'s [[stat:hp]] as long as he is above 50% [[stat:hp]]. Note that absorbing a droplet will also heal [[character:neuvillette]] by 16% of his [[stat:hp]]: without any other source of [[stat:hp]] variation, this should be enough to fully heal you from his [[ability:ca]]'s [[stat:hp]] drain."
+        },
+        {
+            "en": "Teamwise, it is generally recommended to run **[C0] [[character:neuvillette]] with a shield**, as being interrupted during his [[ability:ca]] represents a major DPS loss. His A1 talent is also something to account for when building a team for him, as it increases his [[ability:ca]]'s damage by up to 160% based on the number of [[element:hydro]]-related reactions triggered. This would usually mean having 3 non-[[element:hydro]] characters on the team, but the **utility provided by some characters can make it worth sacrificing one stack of this passive** (i.e. [[element:hydro]] resonance, shield, DMG% bonus)."
+        },
+        {
+            "en": "As his A4 talent provides up to 30% [[stat:hydro-dmg]] bonus, and given his strong [[stat:hp]]-scaling damage, it can sometimes be better to use an **[[stat:hp%]] goblet over a [[stat:hydro-dmg]] one** (usually when paired with several other sources of DMG% bonuses such as **[[character:furina]]** or **[[set:scroll]] (4)** for example)."
         },
         {
             "en": "## [[note:wip-weapon]]\n- [[weapon:nocturnes-curtain-call]]\n- [[weapon:hymn-of-the-maelstrom]]\n- [[weapon:starsealed-edict]]\n"
         },
         {
             "en": "## [[note:wip-artifact]]\n- [[set:heart-of-the-furnace]]\n"
+        }
+    ],
+    "tips": [
+        {
+            "title": {
+                "en": "[[character:neuvillette]] & [[character:furina]]"
+            },
+            "content": {
+                "en": "With his [[ability:ca]]'s [[stat:hp]] drain and the droplet's healing, [[character:neuvillette]] can basically get **the maximum stacks of [[character:furina]]'s [[ability:burst]] by himself**, without needing a healer on the team. Because of this, you can freely choose to bring a healer to get the stacks faster or run a support character for [[character:neuvillette]], depending on your options."
+            }
         }
     ]
 }
