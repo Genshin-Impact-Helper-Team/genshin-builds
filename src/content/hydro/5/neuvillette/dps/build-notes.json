@@ -6,13 +6,16 @@
     },
     "notes": [
         {
-            "en": "[[character:neuvillette]] is a DPS who uses his **[[ability:ca]]s to deal damage**. Using his [[ability:skill]] and [[ability:burst]] will respectively generate 3 and 6 droplets nearby: his [[ability:ca]] can then use up to 3 droplets at a time to load faster. When fully loaded, it will deal continuous [[element:hydro]] DMG **based on his max [[stat:hp]]**, while draining [[character:neuvillette]]'s [[stat:hp]] as long as he is above 50% [[stat:hp]]. Note that absorbing a droplet will also heal [[character:neuvillette]] by 16% of his [[stat:hp]]: without any other source of [[stat:hp]] variation, this should be enough to fully heal you from his [[ability:ca]]'s [[stat:hp]] drain."
+            "en": "[[character:neuvillette]] is a DPS who uses his **[[ability:ca]]s to deal damage**. Using his [[ability:skill]] and [[ability:burst]] will respectively generate 3 and 6 droplets nearby: his [[ability:ca]] can then use up to 3 droplets at a time to load faster. When fully loaded, it will deal continuous [[element:hydro]] DMG **based on his max [[stat:hp]]**, while draining [[character:neuvillette]]'s [[stat:hp]] as long as he is above 50% [[stat:hp]]. Note that absorbing a droplet will also heal [[character:neuvillette]] by 16% of his [[stat:hp]]: without any other source of [[stat:hp]] variation, this should be enough to fully heal you from his [[ability:ca]]'s [[stat:hp]] drain.",
+            "fr": "[[character:neuvillette]] est un DPS qui utilise son **[[ability:ca]] pour infliger des dégâts**. Utiliser son [[ability:skill]] et [[ability:burst]] génère respectivement 3 et 6 gouttes à proximité: son [[ability:ca]] peut ensuite consommer jusqu'à 3 gouttes à la fois pour charger plus rapidement. Une fois complètement chargée, elle infligera des DGT [[element:hydro]] en continu **en fonction de ses [[stat:hp]] max**, tout en drainant les [[stat:hp]] de [[character:neuvillette]] tant qu'il a plus de 50% de ses [[stat:hp]]. Notez qu'absorber une goutte soigne aussi [[character:neuvillette]] de 16% de ses [[stat:hp]]: sans autre source de variation de [[stat:hp]], cela devrait être suffisant pour vous soigner complètement du drain de [[stat:hp]] de son [[ability:ca]]."
         },
         {
-            "en": "Teamwise, it is generally recommended to run **[C0] [[character:neuvillette]] with a shield**, as being interrupted during his [[ability:ca]] represents a major DPS loss. His A1 talent is also something to account for when building a team for him, as it increases his [[ability:ca]]'s damage by up to 160% based on the number of [[element:hydro]]-related reactions triggered. This would usually mean having 3 non-[[element:hydro]] characters on the team, but the **utility provided by some characters can make it worth sacrificing one stack of this passive** (i.e. [[element:hydro]] resonance, shield, DMG% bonus)."
+            "en": "Teamwise, it is generally recommended to run **[C0] [[character:neuvillette]] with a shield**, as being interrupted during his [[ability:ca]] represents a major DPS loss. His A1 talent is also something to account for when building a team for him, as it increases his [[ability:ca]]'s damage by up to 160% based on the number of [[element:hydro]]-related reactions triggered. This would usually mean having 3 non-[[element:hydro]] characters on the team, but the **utility provided by some characters can make it worth sacrificing one stack of this passive** (e.g. [[element:hydro]] resonance, a shield, DMG% bonus).",
+            "fr": "Au niveau des équipes, il est généralement recommendé de jouer **[[character:neuvillette]] [C0] avec un bouclier**, puisqu'être interrompu pendant son [[ability:ca]] représente une perte importante de DPS. Son passif A1 est aussi quelque chose à prendre en compte lorsque vous composez une équipe pour lui, puisqu'il augmente les dégâts de son [[ability:ca]] jusqu'à 160% selon le nombre de réactions liées à l'[[element:hydro]] déclenchées. Sur le papier, cela signifie qu'il faudrait toujours avoir 3 personnages autres que [[element:hydro]] dans l'équipe, mais en pratique **les commodités de certains personnages sont suffisamment intéréssantes pour justifier perdre un cumul du passif** (par exemple la résonnance [[element:hydro]], un bouclier, du bonus de DGT%)."
         },
         {
-            "en": "As his A4 talent provides up to 30% [[stat:hydro-dmg]] bonus, and given his strong [[stat:hp]]-scaling damage, it can sometimes be better to use an **[[stat:hp%]] goblet over a [[stat:hydro-dmg]] one** (usually when paired with several other sources of DMG% bonuses such as **[[character:furina]]** or **[[set:scroll]] (4)** for example)."
+            "en": "Since his A4 talent provides up to 30% [[stat:hydro-dmg]] bonus, and given his strong [[stat:hp]]-scaling damage, it can sometimes be better to use an **[[stat:hp%]] goblet over a [[stat:hydro-dmg]] one** (usually when paired with several other sources of DMG% bonuses, such as **[[character:furina]]** or **[[set:scroll]] (4)**).",
+            "fr": "Comme son passif A4 offre jusqu'à 30% de bonus de [[stat:hydro-dmg]], et puisque ses dégâts ont un gros scaling sur ses [[stat:hp]], il est parfois recommandé d'utiliser une **coupe [[stat:hp%]] plutôt qu'une coupe [[stat:hydro-dmg]]** (en général lorsqu'il est joué avec plusieurs autres sources de bonus de DGT%, comme **[[character:furina]]** ou **[[set:scroll]] (4)** par exemple)."
         },
         {
             "en": "## [[note:wip-weapon]]\n- [[weapon:nocturnes-curtain-call]]\n- [[weapon:hymn-of-the-maelstrom]]\n- [[weapon:starsealed-edict]]\n"
@@ -24,10 +27,21 @@
     "tips": [
         {
             "title": {
+                "en": "More about [[ability:ca]]",
+                "fr": "En savoir plus sur son [[ability:ca]]"
+            },
+            "content": {
+                "en": "[[character:neuvillette]]'s [[ability:ca]] lasts 3 seconds, does not consume stamina and can hit each enemy up to 8 times. You do not need to maintain the input for the whole [[ability:ca]]'s duration: in fact, **releasing it right when the circle appears lets you start firing the [[ability:ca]] earlier** than just keeping it pressed and letting it fire automatically.",
+                "fr": "L'[[ability:ca]] de [[character:neuvillette]] dure 3 secondes, ne consomme pas d'endurance et peut toucher chaque ennemi jusqu'à 8 fois. Il n'est pas nécéssaire de maintenir le bouton appuyé pendant toute la durée de l'[[ability:ca]]: vous pouvez d'ailleurs **le relâcher dès lors que le cercle apparaît pour commencer l'[[ability:ca]] plus tôt** que si vous l'aviez juste maintenu et l'aviez laissé commencer automatiquement."
+            }
+        },
+        {
+            "title": {
                 "en": "[[character:neuvillette]] & [[character:furina]]"
             },
             "content": {
-                "en": "With his [[ability:ca]]'s [[stat:hp]] drain and the droplet's healing, [[character:neuvillette]] can basically get **the maximum stacks of [[character:furina]]'s [[ability:burst]] by himself**, without needing a healer on the team. Because of this, you can freely choose to bring a healer to get the stacks faster or run a support character for [[character:neuvillette]], depending on your options."
+                "en": "With the [[stat:hp]] drain from his [[ability:ca]] and the healing from droplets, [[character:neuvillette]] can basically get **the maximum stacks of [[character:furina]]'s [[ability:burst]] by himself**, without needing a healer on the team. Because of this, you can freely choose to bring a healer to gain stacks faster or run another support character for [[character:neuvillette]], depending on your options.",
+                "fr": "Avec le drain de [[stat:hp]] de son [[ability:ca]] et le soin offert par les gouttes, [[character:neuvillette]] peut **à lui seul générer le maximum de cumuls de l'[[ability:burst]] de [[character:furina]]**, sans avoir besoin d'un soigneur dans l'équipe. Pour cette raison, vous pouvez librement choisir de quand même avoir un soigneur dans l'équipe pour obtenir les cumuls plus rapidement, ou bien d'avoir un support supplémentaire pour [[character:neuvillette]], selon vos options."
             }
         }
     ]

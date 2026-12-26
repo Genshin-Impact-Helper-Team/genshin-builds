@@ -15,6 +15,17 @@ body:has(.decorations) .build-content {
   background-color: color-mix(in srgb, var(--bg), #00000088 20%);
 }
 
+body:has(.decorations) .home-last-update {
+    background: linear-gradient(
+    to right,
+    transparent,
+    var(--bg) 5%,
+    var(--bg) 95%,
+    transparent
+    );
+    padding: 12px;
+}
+
 .decorations {
   position: fixed;
   z-index: -1;
