@@ -62,6 +62,7 @@
         {
             "items": [
                 "wolfs-gravestone",
+                "torrents-of-spring",
                 {
                     "name": "the-unforged",
                     "note": {
@@ -98,7 +99,6 @@
             "items": [
                 {
                     "name": "skyward-pride",
-                    "refinement": 5,
                     "note": {
                         "en": "If the [[stat:er]] provided by this weapon is useful, it can perform better than **[[weapon:tidal-shadow]]**.",
                         "fr": "Si la [[stat:er]] offerte par cette arme est utile, elle peut devenir meilleure que **[[weapon:tidal-shadow]]**.",
@@ -121,8 +121,17 @@
                     }
                 },
                 {
-                    "name": "talking-stick",
+                    "name": "blazing-lionfang",
                     "refinement": 5,
+                    "note": {
+                        "en": "If the [[stat:er]] provided by this weapon is useful, it can perform similarly to **[[weapon:song-of-broken-pines]]**.",
+                        "fr": "Si la [[stat:er]] offerte par cette arme est utile, elle peut peut devenir similaire à **[[weapon:song-of-broken-pines]]**.",
+                        "it": "Se la [[stat:er]] fornita da quest'arma è utile, può avere prestazioni simili a **[[weapon:song-of-broken-pines]]**.",
+                        "ru": "Если [[stat:er]] на этом оружии полезно, оно соответствует **[[weapon:song-of-broken-pines|Песни разбитых сосен]]**."
+                    }
+                },
+                {
+                    "name": "talking-stick",
                     "note": {
                         "en": "Assumes the passive is inactive. With the [[element:pyro]] passive active, **[[weapon:talking-stick]] [R1]** can perform on par with **[[weapon:tidal-shadow]]**, and **[[weapon:talking-stick]] [R5]** with **[[weapon:wolfs-gravestone]]**.",
                         "fr": "Suppose que le passif est inactif. Avec le passif [[element:pyro]] actif, **[[weapon:talking-stick]] [R1]** peut être équivalent à **[[weapon:tidal-shadow]]**, et **[[weapon:talking-stick]] [R5]** à **[[weapon:wolfs-gravestone]]**.",

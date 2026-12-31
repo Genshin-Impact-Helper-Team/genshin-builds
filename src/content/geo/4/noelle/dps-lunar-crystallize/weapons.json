@@ -44,11 +44,6 @@
         },
         {
             "items": [
-                "verdict"
-            ]
-        },
-        {
-            "items": [
                 {
                     "name": "skyward-pride",
                     "note": {
@@ -57,13 +52,7 @@
                         "it": "In team con requisiti di [[stat:er]] alti, quest'arma ha prestazioni simili a **[[weapon:a-teaspoon-of-transcendence]]**.",
                         "ru": "В командах с высокими требованиями к энергии может соответствовать **[[weapon:a-teaspoon-of-transcendence|Чайную ложку трансцендентности]]**."
                     }
-                },
-                "forged-by-the-golden-melody"
-            ]
-        },
-        {
-            "items": [
-                "blackcliff-slasher"
+                }
             ]
         },
         {

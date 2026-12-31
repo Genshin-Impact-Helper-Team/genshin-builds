@@ -67,6 +67,18 @@
                     }
                 }
             ]
+        },
+        {
+            "items": [
+                {
+                    "name": "archaic-petra",
+                    "pieces": 4,
+                    "note": {
+                        "en": "Subpar set for personal damage, but can be a good option for team damage in cases where [[character:noelle]]'s damage share is low and other characters can benefit from the DMG% buff.",
+                        "ru": "Слабый вариант для личного урона, но может быть хорошим выбором для урона отряда в случаях, когда личный урон [[character:noelle]] низок, а другим персонажим полезен Бонус урона."
+                    }
+                }
+            ]
         }
     ]
 }
