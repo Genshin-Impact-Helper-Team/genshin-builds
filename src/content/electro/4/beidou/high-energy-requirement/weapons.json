@@ -15,6 +15,13 @@
         },
         {
             "items": [
+                {
+                    "name": "torrents-of-spring",
+                    "note": {
+                        "en": "Assumes [[character:beidou]] can trigger [[element:stellar-conduct]] before using [[ability:burst]]. Best option with on-fielders who can take advantage of the [[element:stellar-conduct]] buff.",
+                        "ru": "Предполагается, что [[character:beidou]] может закрыть [[element:stellar-conduct]] до использования [[ability:burst|Взрыва стихии]]. Лучший выбор в отрядах, где персонажу на поле полезен бонус к урону [[element:stellar-conduct|Звёздного проводника]]."
+                    }
+                },
                 "a-teaspoon-of-transcendence",
                 "beacon-of-the-reed-sea"
             ]
@@ -33,6 +40,10 @@
         {
             "items": [
                 "the-unforged",
+                {
+                    "name": "blazing-lionfang",
+                    "refinement": 5
+                },
                 {
                     "name": "tidal-shadow",
                     "refinement": 5,

@@ -2,20 +2,22 @@
     "artifact_sets": [
         {
             "groups": [
-             {
+                {
                     "items": [
                         {
                             "name": "long-nights-oath",
                             "pieces": 4,
                             "note": {
                                 "en": "With slow Plunge execution, this set has poorer uptime and might not be a big increase over **[[set:vermillion-hereafter]] (4)** and **[[set:marechaussee-hunter]] (4)**.",
-                                "de": "Bei langsamer Ausführung von Xiaos Spielstil macht dieses Set möglicherweise keinen großen Unterschied zu **[[set:vermillion-hereafter]] (4)** und **[[set:marechaussee-hunter]] (4)**."
+                                "fr": "Si les attaques plongeantes ne sont pas exécutées rapidement,  l'uptime de ce set sera plus bas et risque donc de ne pas apporter grand chose de plus que **[[set:vermillion-hereafter]] (4)** ou **[[set:marechaussee-hunter]] (4)**.",
+                                "de": "Bei langsamer Ausführung von Xiaos Spielstil macht dieses Set möglicherweise keinen großen Unterschied zu **[[set:vermillion-hereafter]] (4)** und **[[set:marechaussee-hunter]] (4)**.",
+                                "ru": "При медленном выполнении атак в падении может проседать аптайм сетбонуса, из-за чего набор не даёт значительного прироста в силе в сравнении с **[[set:vermillion-hereafter|Киноварным загробьем]] (4)** and **[[set:marechaussee-hunter|Охотником Сумеречного двора]] (4)**."
                             }
                         }
                     ]
-                 }
+                }
             ]
-         },
+        },
         {
             "groups": [
                 {

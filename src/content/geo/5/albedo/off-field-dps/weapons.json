@@ -20,6 +20,14 @@
         },
         {
             "items": [
+                {
+                    "name": "cinnabar-spindle",
+                    "refinement": 5
+                }
+            ]
+        },
+        {
+            "items": [
                 "lightbearing-moonshard"
             ]
         },
@@ -40,10 +48,6 @@
                     }
                 },
                 "light-of-foliar-incision",
-                {
-                    "name": "cinnabar-spindle",
-                    "refinement": 5
-                },
                 "primordial-jade-cutter"
             ]
         }
