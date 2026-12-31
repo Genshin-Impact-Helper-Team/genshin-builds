@@ -1,0 +1,36 @@
+{
+    "weapons": [
+        {
+            "items": [
+                "torrents-of-spring"
+            ]
+        },{
+            "items": [
+                {
+                    "name": "blazing-lionfang",
+                    "refinement": "5"
+                }
+            ]
+        },
+        {
+            "items": [
+                "skyward-pride",
+                {
+                    "name": "ultimate-overlords-mega-magic-sword",
+                    "refinement": "5"
+                }
+            ]
+        },
+        {
+            "items": [
+                {
+                    "name": "favonius-greatsword",
+                    "note": {
+                        "en": "[[note:favo]]."
+                    }
+                }
+            ]
+        }
+    ]
+
+}

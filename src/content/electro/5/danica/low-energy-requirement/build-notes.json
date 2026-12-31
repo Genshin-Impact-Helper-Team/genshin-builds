@@ -1,6 +1,6 @@
 {
     "name": {
-        "en": "Shield & Buff Support"
+        "en": "Shield & Buff Support (Low Energy Requirement)"
     },
     "notes": [
         {
@@ -19,18 +19,10 @@
     "tips": [
         {
             "title": {
-                "en": "Will to Cleanse: Indicator"
+                "en": "When to Swap Danica back On-Field"
             },
             "content": {
                 "en": "When [[character:danica]] has achieved maximum Will to Cleanse, her special resource, her icon and nameplate will become a glowy [[element:electro]]-like purple. If she is swapped back on the field, she will automatically use her Special [[ability:skill]]: Will to Protect."
-            }
-        },
-        {
-            "title": {
-                "en": "[[character:danica]]'s [C1]: Energy"
-            },
-            "content": {
-                "en": "[[character:danica]]'s [C1] allows her to restore 20 Energy whenever she uses her Special [[ability:skill]], significantly reducing her energy requirements. This has a cooldown of 14 secnods."
             }
         },
         {

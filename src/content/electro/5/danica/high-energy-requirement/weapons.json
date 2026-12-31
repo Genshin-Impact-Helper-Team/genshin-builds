@@ -1,0 +1,48 @@
+{
+    "weapons": [
+        {
+            "items": [
+                "torrents-of-spring"
+            ]
+        },
+        {
+            "items": [
+                "a-thousand-blazing-suns",
+                "a-teaspoon-of-transcendence",
+                {
+                    "name": "blazing-lionfang",
+                    "refinement": "5"
+                }
+            ]
+        },
+        {
+            "items": [
+                "the-unforged",
+                "verdict",
+                "wolfs-gravestone",
+                "blade-of-atonement",
+                "beacon-of-the-reed-sea"
+            ]
+        },
+        {
+            "items": [
+                "skyward-pride",
+                {
+                    "name": "ultimate-overlords-mega-magic-sword",
+                    "refinement": "5"
+                }
+            ]
+        },
+        {
+            "items": [
+                {
+                    "name": "favonius-greatsword",
+                    "note": {
+                        "en": "[[note:favo]]. This weapon places higher if the team desires energy."
+                    }
+                }
+            ]
+        }
+    ]
+
+}
