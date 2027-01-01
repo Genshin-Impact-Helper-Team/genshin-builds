@@ -1,4 +1,9 @@
 {
+    "notes": [
+        {
+        "en": "**Weapons that provide [[character:danica]] with [[stat:er]] are prioritized if she is the only [[element:electro]] character in the team. Double-[[element:electro]] is assumed otherwise."
+    }
+],
     "weapons": [
         {
             "items": [
