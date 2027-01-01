@@ -31,9 +31,10 @@ const talentRows = talents.talents.map((talent: TalentPriority, index: number) =
 ---
 
 <div class="block build-block talent-card">
-  <h2>{t(locale, 'ui', 'Talents')}</h2>
+  <h2>{t(locale, 'ui', 'Talents Priority')}</h2>
 
   <div class="recommendation-block">
+    <span class="hint-text">{t(locale, 'ui', 'Talents Priority Subtitle')}</span>
     <div class="rank-list">
       {
         talentRows.map((talent) => {

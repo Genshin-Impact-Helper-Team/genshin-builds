@@ -9,6 +9,8 @@
     "Artifacts": "Artéfacts",
     "Weapons": "Armes",
     "Talents": "Aptitudes",
+    "Talents Priority": "Priorité des Aptitudes",
+    "Talents Priority Subtitle": "Le classement indique l'ordre d'amélioration, pas l'investissement final à viser: les aptitudes classées plus bas peuvent nécessiter le même investissement, mais peuvent être améliorées après les autres.",
     "Notes": "Notes",
     "Sets": "Sets",
     "Main Stats": "Stats principales",

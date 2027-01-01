@@ -25,16 +25,7 @@ try {
   throw error;
 }
 
-const {
-  characterSlug,
-  characterName,
-  metadata,
-  element,
-  lang: currentLang,
-  locale,
-  builds,
-  altNames,
-} = pageData;
+const { characterSlug, characterName, metadata, element, lang: currentLang, locale, builds, altNames } = pageData;
 
 const defaultBuildSlug =
   builds.find((build) => build.isBest && !build.isWip)?.slug ?? builds.find((build) => !build.isWip)?.slug;
@@ -56,8 +47,6 @@ const buildHasItemNotes = (notes: any) =>
     notes?.artifacts?.substats,
     notes?.talents?.items,
   ].some((items) => Array.isArray(items) && items.length > 0);
-
-const noteMarkerExplanation = t(locale, 'ui', 'Note marker explanation', undefined, false);
 ---
 
 <CharacterPageLayout
@@ -78,9 +67,7 @@ const noteMarkerExplanation = t(locale, 'ui', 'Note marker explanation', undefin
     hasCalculations: hasBuildCalculations(build.buildNote),
   }))}
 >
-  {altNames.length > 0 && (
-    <span data-pagefind-meta={`aliases:${altNames.join(' ')}`} />
-  )}
+  {altNames.length > 0 && <span data-pagefind-meta={`aliases:${altNames.join(' ')}`} />}
   <div class="character-builds-layout" data-default-build={defaultBuildSlug}>
     {
       builds.map((build) => {
@@ -102,7 +89,7 @@ const noteMarkerExplanation = t(locale, 'ui', 'Note marker explanation', undefin
                 <span class="note-marker-text" aria-hidden="true">
                   ⓘ
                 </span>
-                <span>{noteMarkerExplanation}</span>
+                <span class="hint-text">{t(locale, 'ui', 'Note marker explanation', undefined, false)}</span>
               </div>
             )}
 
