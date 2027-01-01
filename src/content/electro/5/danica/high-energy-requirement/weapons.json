@@ -1,9 +1,4 @@
 {
-    "notes": [
-        {
-        "en": "**Weapons that provide [[character:danica]] with [[stat:er]] are prioritized if she is the only [[element:electro]] character in the team. Double-[[element:electro]] is assumed otherwise."
-    }
-],
     "weapons": [
         {
             "items": [
@@ -12,21 +7,10 @@
         },
         {
             "items": [
-                "a-thousand-blazing-suns",
-                "a-teaspoon-of-transcendence",
                 {
                     "name": "blazing-lionfang",
                     "refinement": "5"
                 }
-            ]
-        },
-        {
-            "items": [
-                "the-unforged",
-                "verdict",
-                "wolfs-gravestone",
-                "blade-of-atonement",
-                "beacon-of-the-reed-sea"
             ]
         },
         {
@@ -41,13 +25,20 @@
         {
             "items": [
                 {
+                    "name": "katsuragikiri-nagamasa",
+                    "refinement": "5"
+                }
+            ]
+        },
+        {
+            "items": [
+                {
                     "name": "favonius-greatsword",
                     "note": {
-                        "en": "[[note:favo]]. This weapon places higher if the team desires energy."
+                        "en": "[[note:favo]]"
                     }
                 }
             ]
         }
     ]
-
 }
