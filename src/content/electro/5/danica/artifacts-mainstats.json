@@ -1,0 +1,19 @@
+{
+    "main_stats": {
+        "sands": [
+            {
+            "name": "er",
+            "note": {
+                "en": "[[stat:er]] Sands should only be necessary if [[character:danica]] needs it to [[ability:burst]] every rotation, especially in Solo-[[element:electro]] teams or in low-energy environments such as Stygian Onslaught. In most situations, you would much prefer an [[stat:atk%]] Sands, and obtain the necessary [[stat:er]] through weapons and artifact substats."
+            }
+        },
+            "atk%"
+        ],
+        "goblet": [
+            "atk%"
+        ],
+        "circlet": [
+            "atk%"
+        ]
+    }
+}

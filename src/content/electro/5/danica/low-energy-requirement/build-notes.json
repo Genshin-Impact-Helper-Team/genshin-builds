@@ -1,0 +1,37 @@
+{
+    "name": {
+        "en": "Shield & Buff Support (Low Energy Requirement)"
+    },
+    "notes": [
+        {
+            "en": "[[character:danica]] is a support character who relies on her [[ability:burst]] to buff allies, her [[ability:skill]] to shred enemy [[element:electro]] resistances, and her Special [[ability:skill]] to shield allies, while also performing coordinated attacks off-field."
+        },
+        {
+            "en": "After using her [[ability:skill]] and swapping [[character:danica]] off-field, having her teammates perform [[element:electro]] or [[element:cryo]] will let her accumulate special resource points, in which, when at maximum, allows her to be swapped back in to create a shield and enter her support stance."
+        },
+        {
+            "en": "While in the support stance, using her [[ability:burst]] will allow her to buff the entire team's ATK, including [[character:danica]]'s, based on her ATK. At **[C0]**, this buff maximizes at 4,000 ATK **in-combat**."
+        },
+        {
+            "en": "In addition, while under a [[ability:polestar-field]], she can shred enemy [[element:cryo]] resistances, and her [[element:electro]] resistance shredding is enhanced. For these reasons, [[character:danica]] is best played in a [[element:stellar-conduct]] team."
+        }
+    ],
+    "tips": [
+        {
+            "title": {
+                "en": "When to Swap [[character:danica]] back On-Field"
+            },
+            "content": {
+                "en": "When [[character:danica]] has achieved the maximum amount of her special resource points, her icon and nameplate will become a glowy [[element:electro]]-like purple. This is the indicator that she is ready to enter her support stance."
+            }
+        },
+        {
+            "title": {
+                "en": "ATK Buff Duration"
+            },
+            "content": {
+                "en": "The duration of [[character:danica]]'s ATK buff lasts slightly longer than the cooldown of her [[ability:burst]], meaning it's possible to have 100% uptime on the buff."
+            }
+        }
+    ]
+}

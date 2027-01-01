@@ -109,6 +109,13 @@ main {
     color: var(--accent);
 }
 
+.hint-text {
+    font-size: 0.76rem;
+    font-weight: normal;
+    color:rgba(255, 255, 255, 0.64);
+    margin: 2px 0;
+}
+
 
 /* -------------------------------------------------------------------------- */
 /*                                   Modals                                   */

@@ -443,7 +443,6 @@
   box-shadow:
     inset 0 0 0 1px rgba(255, 255, 255, 0.09),
     0 12px 28px rgba(0, 0, 0, 0.1);
-  font-size: 0.76rem;
   line-height: 1.2;
 }
 
@@ -680,9 +679,6 @@
   gap: 6px;
   align-items: center;
   margin: 2px 0;
-  color: rgba(255, 255, 255, 0.64);
-  font-size: 0.72rem;
-  font-weight: normal;
   line-height: 1.35;
 }
 

@@ -1,0 +1,21 @@
+{
+    "talents": [
+        {
+            "items": [
+                {
+                    "name": "burst"
+                }
+            ]
+        },
+        {
+            "items": [
+            {
+                    "name": "skill",
+                    "note": {
+                        "en": "[[ability:skill]] talent levels are a low priority investment."
+                    }
+                }
+            ]
+        }
+    ]
+}

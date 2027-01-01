@@ -17,7 +17,7 @@
         "project:sync:apply": "node scripts/sync-build-project.mjs --apply"
     },
     "dependencies": {
-        "astro": "^7.2.0",
+        "astro": "^7.5.2",
         "astro-pagefind": "^2.0.1",
         "marked": "^18.0.3",
         "sass": "^1.102.0",
